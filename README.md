@@ -14,7 +14,7 @@ AI is a useful writing tool. The author remains responsible for facts, context a
 
 See [installation instructions](docs/installation.md) for native plugin packaging, skill upload, copy-and-paste instructions and developer setup. All supported packages share [one skill](skills/slopiquette/SKILL.md).
 
-Try “Check whether the numbers support my recommendation” or “Give my colleague a prompt to repeat this with their own file.” See [eight worked examples with copyable prompts](skills/slopiquette/references/worked-examples.md) and the [sources behind the rules](docs/research.md#how-the-sources-inform-the-installed-skill).
+Try “Check whether the numbers support my recommendation” or “Give my colleague a prompt to repeat this with their own file.” Choose from [eight everyday prompts](skills/slopiquette/references/worked-examples.md) or [six prompts for evidence, approvals and handovers](skills/slopiquette/references/review-and-evidence.md). The [50-site research review](docs/source-review.md) traces the rules to their sources.
 
 ## Repository
 
