@@ -17,6 +17,12 @@ The main reading path is deliberately short. Research detail and all 14 examples
 
 Mode: Read. Preserve the existing type-led workshop direction. Like nohello.net/en, the entry should explain a useful change immediately and demonstrate it with a recognizable message. The visitor is welcomed, never accused. The reference informs the communication pattern, not copied prose or artwork. Keep the deeper material below the short reading path.
 
-Hanken Grotesk medium is self-hosted under OFL; body text uses the system sans stack. White paper, dark ink and moss remain. Hero size reduced to 6rem maximum so the example arrives sooner. Interaction motion is limited to the rewrite change, respecting reduced motion. No decorative photographs or scroll theatre: the writing is the material.
+Hanken Grotesk medium is self-hosted under OFL; body text uses the system sans stack. White paper, dark ink and moss remain. Hero size reduced to 6rem maximum so the example arrives sooner. Reading controls change instantly, including keyboard-triggered rewrites. No decorative photographs or scroll theatre: the writing is the material.
 
 UI SDK Web Components own tabs, accordion, select and button behavior. Keyboard and agent actions share handlers. Translated short guides use the same components, CSS and agent bridge. Native language names, stable URLs, logical alignment, RTL and broad system font fallbacks support localization. Full English material remains clearly labelled where linked from translated guides.
+
+## Shared brain alignment — 2026-11-30
+
+Checked the current `murmur-brain/style/design.md`, `style/motion.md` and `practices/toolkit.md`. Project branding stays standalone. Apply the shared interaction principles: every animation needs a job, keyboard actions are instant, hover is limited to fine pointers, and feedback timers pause while the page is hidden. This reading surface needs no continuous animation or pause control. Removed the tab entrance animation and spatial button press; selected tabs and pressed controls still give immediate visual feedback. This supersedes Taste's minimum-animation and photography quotas for this page.
+
+The shared shadcn lint requirement targets Tailwind 4 plus React/Vue/Svelte. This project uses plain HTML/CSS and UI SDK Web Components, so that lint does not cover its UI. Keep this applicability gap explicit rather than adding an unrelated framework to satisfy the tooling name. Functional checks remain in CI; browser accessibility and visual inspection remain necessary.

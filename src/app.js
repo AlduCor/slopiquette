@@ -6,11 +6,18 @@ import { createAgent, registerTools } from '@ui-sdk/web/agent';
 
 const status = document.querySelector('#status');
 let noticeTimer;
+function scheduleNoticeDismissal() {
+  clearTimeout(noticeTimer);
+  if (!document.hidden && status.textContent) {
+    noticeTimer = setTimeout(() => { status.textContent = ''; }, 6000);
+  }
+}
 function notify(text) {
   status.textContent = text;
-  clearTimeout(noticeTimer);
-  noticeTimer = setTimeout(() => { status.textContent = ''; }, 6000);
+  scheduleNoticeDismissal();
 }
+// Let people read feedback when they return to a backgrounded page.
+document.addEventListener('visibilitychange', scheduleNoticeDismissal);
 async function copy(text) {
   try {
     await navigator.clipboard.writeText(text);
