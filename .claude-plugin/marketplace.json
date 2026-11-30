@@ -1,0 +1,14 @@
+{
+  "name": "slopiquette",
+  "owner": {
+    "name": "Aldu Cornelissen"
+  },
+  "plugins": [
+    {
+      "name": "slopiquette",
+      "source": "./",
+      "description": "A friendly writing workshop and pre-send check for clearer AI-assisted communication."
+    }
+  ],
+  "description": "A friendly writing workshop and pre-send check."
+}

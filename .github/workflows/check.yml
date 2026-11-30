@@ -1,0 +1,28 @@
+name: Check packages
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check site/app.js
+      - run: python3 scripts/package.py
+      - run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          from zipfile import ZipFile
+          for path in [Path('plugin.json'), *Path('.').glob('.*-plugin/*.json')]:
+              json.loads(path.read_text())
+          for path in Path('site/downloads').glob('*.zip'):
+              with ZipFile(path) as archive:
+                  assert archive.testzip() is None
+          PY

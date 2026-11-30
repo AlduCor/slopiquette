@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "slopiquette",
+  "version": "0.1.0",
+  "description": "A friendly writing workshop and pre-send check for clearer AI-assisted communication.",
+  "author": {
+    "name": "Aldu Cornelissen"
+  },
+  "repository": "https://github.com/AlduCor/slop-grenade",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "editing",
+    "communication",
+    "workshop"
+  ]
+}

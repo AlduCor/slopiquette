@@ -1,0 +1,34 @@
+# Research and editorial notes
+
+Checked 30 November 2026. This project is an independent editorial guide, not an AI detector and not affiliated with the research organisations or existing slop-grenade sites.
+
+## Claims
+
+- **40%**: BetterUp Labs and Stanford Social Media Lab, online survey of 1,150 full-time US desk workers, September 2025. Respondents reported receiving workslop in the previous month. https://www.betterup.com/workslop
+- **About half**: BetterUp describes respondents viewing workslop senders as less creative, capable and reliable. This is perceived reputation in a survey, not a measurement of actual competence. https://www.betterup.com/blog/workslop-canada (18 May 2026), and the original HBR study https://hbr.org/2025/09/ai-generated-workslop-is-destroying-productivity
+- **81%**: Reworked reports respondents saying they can usually tell when workplace communication was created using AI. This is self-reported confidence, not tested accuracy. The 2026 Workplace Communication Survey is by Reworked and Korbyt with ICology, with 1,175 full-time US employees at organisations of 50+ employees. https://www.reworked.co/employee-experience/the-ai-golden-rule-for-internal-comms-reduce-dont-produce/ and https://www.gokorbyt.com/resource/ebooks-guides/the-state-of-workplace-communication-survey/
+- A secondary Wellspoken page attributes 81% to SHRM. That attribution could not be substantiated in the linked SHRM report; do not repeat it.
+
+Do not combine these surveys into a single sample, generalise to all workers, claim causation, or imply AI authorship can be diagnosed from the checklist.
+
+## The 14 patterns
+
+The names, examples and fixes are original editorial synthesis, not a validated taxonomy or a claim to reproduce an existing list. All examples are illustrative. “Cut a third” is a memorable editing exercise, not a research finding or a mandatory reduction.
+
+Research basis:
+
+- BetterUp's workslop research: missing substance and context move work to recipients. Informs context dump, magic number, confidence costume and unfinished handover.
+- Reworked/Korbyt communication survey: relevance, actionable content, clarity and repetition. Informs buried ask, echo, option avalanche and context dump.
+- Google developer style: https://developers.google.com/style/tone (respectful conversational tone), https://developers.google.com/style/voice (clear actors and appropriate active voice), https://developers.google.com/style/translation (short, unambiguous sentences). Informs empty opener, abstract verb, adjective pile, fake contrast, heading forest, missing owner and borrowed personality.
+
+These sources support the underlying principles, not each invented pattern name. Good long-form writing, accessibility needs, technical precision and required formats take precedence over brevity.
+
+## Distribution
+
+- Skills CLI source and supported agents: https://github.com/vercel-labs/skills. Current README requires Node 22.20+; project scope is default. Private GitHub repositories require access. Avoid a hard-coded supported-agent count in the page.
+- Claude skill format and ZIP distribution: https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf. ZIP contains `slopiquette/SKILL.md` with name/description frontmatter. Native upload and behaviour must still be checked in each user's product/plan.
+- Paste blocks are portable prompts, not product-specific integrations. Repo snippets supplement existing instructions and should not replace them.
+
+## Naming
+
+`slopgrenades.com` and `noslopgrenade.com` already exist. This project does not claim to have coined the phrase. No text or artwork is copied from those sites.
