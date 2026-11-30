@@ -2,7 +2,7 @@
 
 Help your AI produce work other people can act on. A short explanation, practical examples, and one shared skill.
 
-**Private draft.** The website and public plugin listings have not launched. The repository was created as `AlduCor/slop-grenade`; Slopiquette is the working product name.
+**Private draft.** The website and public plugin listings have not launched. The skill and plugin live in [AlduCor/slopiquette](https://github.com/AlduCor/slopiquette).
 
 ## Our policy
 

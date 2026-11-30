@@ -21,7 +21,7 @@ The repository contains a root Agent Plugins manifest and compatibility manifest
 Add the catalogue in Claude Code:
 
 ```
-/plugin marketplace add AlduCor/slop-grenade
+/plugin marketplace add AlduCor/slopiquette
 ```
 
 Then open the plugin details:
@@ -55,7 +55,7 @@ Label this route “Use with any chat assistant”, not “Install plugin”. In
 The shared SKILL.md follows Agent Skills format. For agents supported by the Skills CLI:
 
 ```
-npx skills add AlduCor/slop-grenade --skill slopiquette
+npx skills add AlduCor/slopiquette --skill slopiquette
 ```
 
 The current installer requires Node 22.20+ and prompts for agents and installation scope. Keep this route under “Developer setup”. Do not advertise a fixed number of agents or universal compatibility. Existing repository instructions can be supplemented with `snippets/AGENTS.md` or `snippets/slopiquette.mdc`. Bot builders can use `snippets/slack-bot.txt`; this is not an installed Slack app.
