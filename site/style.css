@@ -42,3 +42,6 @@ button:active,.button:active{transform:translateY(1px)}
 .share h2{grid-row:span 3;margin:0}.share p{margin:0}.share ui-button{display:block}.share button{width:auto}
 .skip{inset-inline-start:18px}
 @media(max-width:700px){.rules .rule:nth-of-type(n),.share{display:block}.rule p{margin-top:16px}.share p{margin-block:24px}.share h2{margin-bottom:24px}}
+.hero .intro{margin-top:32px;max-width:38ch}.hero{padding-block:40px 56px}
+.rules{padding-block:50px}.patterns{padding-block:28px}.patterns h2{margin:0}.patterns>ui-accordion>ui-accordion-item>ui-accordion-header button{font-size:var(--lead)}
+.pattern-list{margin-top:24px}.evidence{padding-block:20px}.languages{padding-block:40px}.share{padding-block:60px}
