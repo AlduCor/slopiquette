@@ -32,3 +32,18 @@ These sources support the underlying principles, not each invented pattern name.
 ## Naming
 
 `slopgrenades.com` and `noslopgrenade.com` already exist. This project does not claim to have coined the phrase. No text or artwork is copied from those sites.
+
+## How the sources inform the installed skill
+
+The studies below describe particular tasks and populations. The rules and prompts are our editorial applications. The [worked cases](../skills/slopiquette/references/worked-examples.md) use invented briefs so readers can check every claim against the facts supplied.
+
+| Source and evidence | What we took from it | Application in the skill |
+| --- | --- | --- |
+| [BetterUp Labs and Stanford Social Media Lab, Workslop](https://www.betterup.com/workslop), survey and recipient account | A project manager describes quietly redoing a supervisor’s work. A recipient may absorb the cost without ever asking a follow-up. | Do the missing work while drafting. The approval case has the agent find the absent quote before handing the email to Sam. |
+| [Lee et al., CHI 2025](https://doi.org/10.1145/3706598.3713778), 936 examples reported by 319 knowledge workers | Participants described having to verify information and fit generated material into the real task. | Trace a decision-changing claim to its source. The pilot case makes the agent recover the denominator and reconsider the recommendation. |
+| [Oppenheimer, Applied Cognitive Psychology](https://doi.org/10.1002/acp.1178), experiments on needless word complexity | Readers gave less favourable judgements when familiar wording was needlessly complicated. The experiment concerns unnecessary complexity, rather than specialist vocabulary in general. | The valve case restores the familiar verb and keeps the technical stop condition. |
+| [No Slop Grenade](https://noslopgrenade.com/) and [No Hello](https://nohello.net/en/), published teaching examples | One illustrates a database comparison that buries the deciding requirement. The other shows the extra wait created by a greeting sent on its own. | The print-run case gives the choice and its reason in one turn. Courtesy still belongs when it fits the relationship. |
+| [Google Technical Writing, Audience](https://developers.google.com/tech-writing/one/audience), practitioner guidance | Work out what the reader already knows and what else they need for their task. | The poster keeps the logistics. The lift update needs no edit. A recurring task may call for a reusable method. |
+| [Anthropic, Prompting best practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices), vendor guidance | Specify inputs and the desired output, and use examples for behaviour that depends on context. | The ticket prompt gives columns, counting rules, output and exception handling so another person can use it with their own file. |
+
+Deciding when to hand over a prompt, keeping private inputs out of it, and distinguishing proposals from commitments are Slopiquette editorial rules. The sources do not evaluate this skill or measure its effect.

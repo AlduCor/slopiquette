@@ -14,6 +14,8 @@ AI is a useful writing tool. The author remains responsible for facts, context a
 
 See [installation instructions](docs/installation.md) for native plugin packaging, skill upload, copy-and-paste instructions and developer setup. All supported packages share [one skill](skills/slopiquette/SKILL.md).
 
+Try “Check whether the numbers support my recommendation” or “Give my colleague a prompt to repeat this with their own file.” See [eight worked examples with copyable prompts](skills/slopiquette/references/worked-examples.md) and the [sources behind the rules](docs/research.md#how-the-sources-inform-the-installed-skill).
+
 ## Repository
 
 - `site/`: static workshop preview

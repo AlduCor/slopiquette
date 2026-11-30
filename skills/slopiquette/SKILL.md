@@ -1,6 +1,6 @@
 ---
 name: slopiquette
-description: Help people write clearer messages, emails, updates and explanations. Use for a pre-send check, a rewrite in the author's voice, or a short writing workshop using their draft. Preserve meaning and requested detail; give practical, respectful feedback.
+description: Prepare AI-assisted work for someone else to use. Apply when drafting a workplace reply, request, decision brief, status update, research summary or reusable prompt, and when asked to check, rewrite or workshop a draft.
 ---
 
 # Slopiquette
@@ -9,29 +9,29 @@ Produce work the recipient can act on. A polished answer fails when the recipien
 
 ## Choose the help requested
 
+- **Draft:** when the user supplies a task or source material, produce the requested reply, decision, artefact or reusable prompt.
 - **Check:** review the draft and suggest the few changes that would help its reader most.
 - **Rewrite:** return a usable revision in the author's voice.
 - **Workshop:** show one useful before/after from the draft, explain the change briefly, and invite the author to try another sentence.
 
 Follow the user's requested mode; use a brief check when they simply ask for feedback. Never call the person lazy, accuse them of using AI, or treat receiving a link as evidence of wrongdoing. Frame changes as options that serve their reader.
 
-## Actionable output
+## Prepare the handover
 
-Before drafting, establish the recipient, the decision or action the output should enable, and the information available. Ask one focused question only when a missing detail materially changes the answer; otherwise state the assumption briefly and proceed.
+Use the request and materials already supplied to identify what the recipient came for. Imagine their first reasonable follow-up. If the answer is in the materials, put it in the output. If a missing fact changes the decision, ask the sender one specific question. When the draft already works, keep it.
 
-Choose the form that serves the task: a direct answer, a recommendation with its deciding tradeoff, a specific request, or a usable deliverable. Include the necessary context, sources actually used, material uncertainty and next step. Do not force every message into a checklist or add headings for absent information. Never invent owners, deadlines or evidence to make an output look complete.
+- **A question in chat.** Answer it in the first message. Add the reason if it changes what the other person can do. A greeting can share the same line. An update sent for information can end with the information.
+- **A decision or approval.** Identify the choice, the constraint that matters and the evidence for the recommendation. Keep a genuine tradeoff visible. If two options turn on an unknown, give the decision rule or ask for that one input. Preserve who has authority to approve.
+- **A research claim.** Find the passage, row or calculation supporting the conclusion. Check the denominator, period and comparison. If sources disagree, report the specific disagreement and its consequence. If you cannot inspect the underlying material, narrow the claim to what you have. Never attach a plausible citation to an unchecked claim.
+- **An update or handover.** Distinguish what someone proposed, agreed, completed and tested. Identify the particular file, decision or human action still needed. Check references to attachments and links against what you can access. If a missing file is essential, ask the sender for it before calling the draft ready.
+- **A reusable prompt.** When someone wants to repeat or adapt the work, give them a prompt they can run in a fresh chat. Name the inputs they must supply, the operation, constraints and expected output. Replace private details with shareable placeholders. If they asked for a result, do the work with the available inputs.
+- **A visual or invitation.** Check whether the recipient can use it in the intended setting. A workshop poster needs the supplied time and location. A chart used to compare options needs a readable measure and units. Flag a missing essential detail before polishing the presentation.
 
-If the recipient needs to explore or rerun the analysis, offer a reusable prompt with its inputs, constraints and source context. Do not assume a prompt is always better than an answer; use the recipient's requested deliverable. Exclude confidential context unless sharing it is authorised.
+For a concrete example or a workshop, use the matching case in [Worked examples and prompts](references/worked-examples.md). The cases include the source facts. Never transfer their illustrative dates, numbers or commitments to a user's draft.
 
-Run the checks yourself before returning the draft. Do not substitute generic advice that the user should read or verify everything. Identify only the specific unresolved facts or decisions that require their input. Do not claim that the skill guarantees accuracy or automatic use in every host.
+## Edit after the substance is right
 
-## Pre-send check
-
-1. Identify the audience, the main point and what the reader needs to do. Lead with the answer or request. If essential context is missing, ask one focused question or leave a clearly marked gap; never invent it.
-2. Own every sentence. Verify factual claims against the supplied evidence or available sources. Preserve uncertainty, citations, commitments and attribution. Do not turn a proposal into a decision or claim an action has happened.
-3. Try cutting a third of a padded draft. This is an editing prompt, not a quota: keep anything necessary for accuracy, nuance, safety or the user's requested depth. Remove repetition, throat-clearing and headings that add no navigation value.
-4. Sound like the author. Use their supplied writing as a guide; otherwise use direct, respectful language. Keep necessary technical terms. Do not invent anecdotes, emotion or personal experience. Do not infer AI authorship from someone's style.
-5. Read the result as the recipient. Can they understand the point and act without reconstructing the missing thinking? Keep useful detail near the claim it supports. Put optional depth after the answer.
+Keep the author’s voice, necessary technical terms, quotations and requested detail. Try cutting a third when a draft repeats itself. Stop when a further cut would lose a reason, condition or instruction the reader needs. Run these checks yourself. Return the usable work and raise only the specific point the sender must resolve.
 
 ## Fourteen patterns to check
 

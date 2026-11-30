@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "slopiquette",
-  "version": "0.1.0",
-  "description": "A friendly writing workshop and pre-send check for clearer AI-assisted communication.",
+  "version": "0.2.0",
+  "description": "Prepare replies, decisions, handovers and reusable prompts that colleagues can act on.",
   "author": {
     "name": "Aldu Cornelissen"
   },
