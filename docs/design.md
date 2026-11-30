@@ -11,4 +11,12 @@ Direction: type-only-statement, dealt by design-taste-frontend. The actual befor
 
 Argument: a link names the problem; a rewrite demonstrates it; research explains the reader cost; three rules offer a remedy; the list supplies examples; installation makes the remedy reusable; sharing makes a polite request.
 
-The main reading path is deliberately short. Research detail and all 14 examples are disclosed on demand. Native details elements work without JavaScript; all installer text remains available without tabs or clipboard access.
+The main reading path is deliberately short. Research detail and all 14 examples are disclosed on demand. Without JavaScript, all accordion content and installer text remain visible; tabs degrade to both examples in reading order.
+
+## Nohello reference and multilingual refinement
+
+Mode: Read. Preserve the existing type-led workshop direction. Like nohello.net/en, the entry should explain a useful change immediately and demonstrate it with a recognizable message. The visitor is welcomed, never accused. The reference informs the communication pattern, not copied prose or artwork. Keep the deeper material below the short reading path.
+
+Hanken Grotesk medium is self-hosted under OFL; body text uses the system sans stack. White paper, dark ink and moss remain. Hero size reduced to 6rem maximum so the example arrives sooner. Interaction motion is limited to the rewrite change, respecting reduced motion. No decorative photographs or scroll theatre: the writing is the material.
+
+UI SDK Web Components own tabs, accordion, select and button behavior. Keyboard and agent actions share handlers. Translated short guides use the same components, CSS and agent bridge. Native language names, stable URLs, logical alignment, RTL and broad system font fallbacks support localization. Full English material remains clearly labelled where linked from translated guides.

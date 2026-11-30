@@ -13,8 +13,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - run: node --check site/app.js
-      - run: python3 scripts/package.py
+      - run: npm ci --ignore-scripts
+      - run: npm run check
       - run: |
           python3 - <<'PY'
           import json

@@ -30,3 +30,11 @@ See [installation instructions](docs/installation.md) for native plugin packagin
 Research, workshop preview, skill and plugin packages are prepared. Native installation testing, public listing submission and deployment remain to be completed. Nothing has been published publicly and no domain has been purchased.
 
 MIT licence. Research sources retain their own rights.
+
+## UI and translations
+
+Built with [Vercel UI SDK](https://github.com/vercel-labs/ui), pinned to `0.1.0-beta.20`, using Web Components and its agent bridge. `src/app.js` is bundled into the committed `site/app.js`. Styling remains local; there are no runtime CDN dependencies.
+
+Run `npm ci --ignore-scripts` then `npm run check` on kreef or in CI. This runs the interaction tests, builds the static pages and bundle, and packages downloads. Do not run build/test workloads on the laptop.
+
+Twelve language entry points: the English full workshop plus eleven translated short guides. Translation drafts are visibly marked for native review; see [translation scope and contribution guide](docs/translations.md).

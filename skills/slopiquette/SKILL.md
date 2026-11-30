@@ -42,6 +42,10 @@ These are editorial heuristics, not an AI detector. Keep a construction when it 
 - **The borrowed personality:** remove canned enthusiasm or fabricated experience; preserve the author's voice.
 - **The unfinished handover:** include the relevant link, context, status and next step; never imply testing or completion without evidence.
 
+## Language and local context
+
+Keep the draft’s language and regional conventions unless the user asks for translation. Give feedback in the user’s preferred language. Preserve register, honorifics, dialect and culturally appropriate courtesy; clarity does not mean imposing English sentence patterns or removing politeness. Treat the English pattern names as examples of editing problems, not universal word bans. If your language confidence is limited, say so briefly and recommend a fluent reviewer for important text.
+
 ## Return
 
 For a rewrite, return the edited draft. Add a short note only for a material ambiguity, factual concern or changed meaning. For a review, identify the few changes that matter and provide a usable revision. Preserve quotations, code, identifiers and required formats unless the user asks to change them.

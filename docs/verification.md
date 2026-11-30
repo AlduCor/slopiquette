@@ -9,3 +9,13 @@
 - Mobile viewport override did not visibly resize the preview; mobile visual acceptance remains open.
 - Cloudflare registrar showed slopiquette.com available for USD 11.17, renewing at USD 11.17/year. No domain was added to cart or purchased. Quote is not a reservation.
 - This is a private review draft. Cloudflare public deployment remains disabled in configuration, as requested before review.
+
+## UI SDK and languages — 2026-11-30
+
+- `npm run check` on kreef: exit 0. Four interaction tests pass: tab keyboard/focus, all 14 pattern disclosures, all eight tool routes through the agent API, clipboard success/recovery. Static build and both ZIP packages succeed.
+- `git diff --check`: exit 0.
+- Browser: English before/after and Codex tool route work; Arabic translated copy reports success. English and German phone layouts, Arabic RTL phone and Japanese tablet visually inspected. No browser console errors observed. No horizontal overflow measured at 390px for English or Arabic. These are emulated browser widths, not physical-device or screen-reader acceptance.
+- Taste CSS lint: exit 0, two warnings for the select's form-control borders, retained for affordance.
+- Taste inspector: executed twice on kreef at 1440, 768 and 390px. Fixed uneven habit/share layouts and skip-link edge placement. Final exit 1: three design-policy findings remain (no photography, few animated elements, sparse collapsed-list/end-of-page screens), plus no-video warning. These are documented deviations for the requested nohello-like reading resource; no claim of a clean taste gate. No overflow or heading-wrap failures reported. Screenshot sets retained locally in `artifacts/visual/`.
+- Manual critique: clear first-screen purpose, useful live rewrite, readable phone hierarchy, consistent white/moss typography. Remaining limitation: the full English library takes more scrolling than the short translated guides; translations and native plugin installation still require human/provider review.
+- Translation scope: 11 AI-drafted short guides plus English; no claim that the full library is translated. Generated HTML validates required keys and includes complete example/habits/prompt without a translation service. Arabic sets `dir=rtl`; all pages set language and link language metadata.

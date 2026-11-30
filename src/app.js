@@ -1,0 +1,41 @@
+import '@ui-sdk/web/tabs';
+import '@ui-sdk/web/accordion';
+import '@ui-sdk/web/select';
+import '@ui-sdk/web/button';
+import { createAgent, registerTools } from '@ui-sdk/web/agent';
+
+const status = document.querySelector('#status');
+let noticeTimer;
+function notify(text) {
+  status.textContent = text;
+  clearTimeout(noticeTimer);
+  noticeTimer = setTimeout(() => { status.textContent = ''; }, 6000);
+}
+async function copy(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    notify(document.body.dataset.copied ?? 'Copied. Ready to paste.');
+  } catch {
+    notify(document.body.dataset.copyFailed ?? 'Copy is unavailable here. Select the text and copy it manually.');
+  }
+}
+for (const button of document.querySelectorAll('ui-button[data-copy]')) {
+  button.addEventListener('action', event => {
+    event.detail.waitUntil(copy(document.getElementById(button.dataset.copy).textContent.trim()));
+  });
+}
+const chooser = document.querySelector('#tool');
+const routes = { chatgpt: 'chat', gemini: 'chat', copilot: 'chat', other: 'chat', claude: 'claude', codex: 'agent', 'claude-code': 'agent', cursor: 'agent' };
+function showRoute(value) {
+  const route = routes[value] ?? 'chat';
+  for (const panel of document.querySelectorAll('[data-route]')) {
+    panel.hidden = panel.dataset.route !== route && !(route === 'claude' && panel.dataset.route === 'chat');
+  }
+}
+chooser?.addEventListener('valuechange', event => showRoute(event.detail.value));
+if (chooser) showRoute(chooser.value ?? 'chatgpt');
+document.querySelector('#share')?.addEventListener('action', event => {
+  event.detail.waitUntil(copy(document.querySelector('#share-message').textContent));
+});
+export const agent = createAgent();
+registerTools(agent, { allow: step => !step.confirm });
