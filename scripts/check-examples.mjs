@@ -16,6 +16,7 @@ page.on('console',m=>{if(m.type()==='error') errors.push(m.text());});
 await page.goto(`${base}/en/`);
 await page.locator('.scene-host .app-window').first().waitFor();
 await page.locator('#examples').scrollIntoViewIfNeeded();
+assert.equal(await page.locator('.essay-slide .app-window:visible').count(),1,'animated essay uses one editor');
 await page.waitForTimeout(1600);
 await page.screenshot({path:`${output}desktop-playing.png`});
 await page.locator('#example-motion button').click();
@@ -61,7 +62,7 @@ for(const width of [1280,390]) {
    assert.equal(await page.locator('#example-position').textContent(),`${i+1} / 4`);
    const slide=page.locator('[data-blossom-slide]').nth(i);
    assert.equal(await slide.evaluate(e=>e.inert),false);
-   assert.equal(await slide.locator('.app-window').count(),2);
+   assert.equal(await slide.locator('.app-window:visible').count(),2);
    assert.equal(await page.locator('#example-fix').count(),0);
    const accessible=await slide.locator('[data-readable]').textContent();
    assert.ok(accessible.includes(await slide.locator('[data-readable]').getAttribute('data-before')));

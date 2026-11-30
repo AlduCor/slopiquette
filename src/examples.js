@@ -90,7 +90,10 @@ export function mountExamples(root) {
     const pointer = Boolean(event && pointerAction && event.detail?.source !== 'agent');
     pointerAction = false;
     instant = !pointer || reduced.matches;
-    if (!pointer) states[index].elapsed = duration(index);
+    if (!pointer) {
+      states[index].elapsed = duration(index);
+      slides[index].toggleAttribute('data-skip-playback', true);
+    }
     select(index);
     carousel.goTo(index, { behavior: pointer && !reduced.matches ? 'smooth' : 'instant' });
   }
@@ -100,6 +103,7 @@ export function mountExamples(root) {
   motion.addEventListener('action', () => {
     instant = reduced.matches;
     if (states[active].elapsed >= duration(active)) {
+      slides[active].removeAttribute('data-skip-playback');
       states[active] = { elapsed: 0, epoch: states[active].epoch + 1 };
       paused = false;
     } else paused = !paused;

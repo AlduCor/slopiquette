@@ -2,7 +2,7 @@
 
 ## Thesis
 
-Show a familiar action making communication worse. The document stays present while the pointer selects a word, opens its synonym menu, clicks a more convoluted choice, and replaces it in place. The useful version stays visible alongside. The other three examples apply the same contrast to email, chat and a poster.
+Show a familiar action making communication worse. The document stays present while the pointer selects a word, opens its synonym menu, clicks a more convoluted choice, and replaces it in place. One editor shows the whole essay transformation. The other three examples apply the same contrast to email, chat and a poster.
 
 ## Components
 
@@ -17,7 +17,7 @@ Show a familiar action making communication worse. The document stays present wh
 
 After 900 ms, each word gets a 2800 ms sequence: approach (0–400), select with the cursor (400–820), hold (820–1000), open menu (1000–1160), move onto replacement (1350–1630), click (1800–2000), swap in place (2000–2180), then hold the selection before moving on. Menu enter is 160 ms, replacement 180 ms; selection drag is deliberately slower so its cause is visible. Cursor travel uses ease-in-out for an already visible object; entrances use ease-out. No bounce.
 
-The comparison does not toggle: red × / Before and green ✓ / Better are visible together. It stacks on phones. No auto advance. One local pause/replay control belongs inside the animated window.
+Email, chat and poster examples show both versions together. The essay shows both static versions when playback is skipped or reduced. It stacks on phones. No auto advance. One local pause/replay control belongs inside the animated window.
 
 Keyboard/agent navigation and reduced motion show the completed comparison immediately. Playback pauses outside the viewport, behind another header tab and while the page is hidden. All content has a static transcript, and translations use the same implementation.
 

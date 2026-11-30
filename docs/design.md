@@ -29,7 +29,7 @@ Open Graph and large-image Twitter metadata are rendered into static HTML. `SITE
 
 ## Example carousel
 
-Approved story: the school essay synonym tool, a vague email, a sprawling work chat and a generic AI poster. The problem and an actionable output appear together, marked with a red cross and green check. Comparisons stack on phones. No automatic slide advance.
+Approved story: the school essay synonym tool, a vague email, a sprawling work chat and a generic AI poster. The essay transforms in one editor. The other slides show the problem and an actionable output together, marked with a red cross and green check. Comparisons stack on phones. No automatic slide advance.
 
 Blossom Carousel 1.6.1 owns native scrolling and drag. UI SDK owns all operable controls and agent access. The illustrated app windows are React islands built from official shadcn/ui Card, Avatar, Badge and Separator components, Tailwind 4 utilities and Lucide icons. Their local styling reproduces editor chrome; these are illustrations, not pretend working editors. See THIRD_PARTY_NOTICES.md for component provenance.
 

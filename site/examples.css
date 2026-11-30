@@ -114,3 +114,12 @@
 
 .word-menu{left:var(--menu-x);top:var(--menu-y)}
 .scripted-pointer svg{color:var(--editor-ink);stroke:white}
+
+/* The essay demonstrates both versions in the same document. */
+@media(prefers-reduced-motion:no-preference){
+  .essay-slide:not([data-skip-playback]) .comparison{display:block}
+  .essay-slide:not([data-skip-playback]) .better-side,
+  .essay-slide:not([data-skip-playback]) .comparison-label{display:none}
+  .essay-slide:not([data-skip-playback]) .example-motion button{top:4px;inset-inline-end:4px}
+}
+.enhanced .example-slide[inert]{height:0;overflow:hidden}
