@@ -1,16 +1,15 @@
 # Add Slopiquette to your workflow
 
-Draft installation guide. Public directory listings are not live. The repository is private during review. Do not present a marketplace install button as available until its listing exists and has been tested.
+## When someone pastes the website prompt
 
-## The visitor's path
+Apply Slopiquette to the current conversation immediately. Choose the setup route from the capabilities available in this session. Product names alone do not establish that an account can install plugins or save instructions.
 
-1. Choose the app you use.
-2. See the easiest supported method, with one primary action and up to three steps.
-3. Try: “Use Slopiquette to improve this: We should look into the various options and circle back with stakeholders in due course.”
+- **You can read the repository.** Use the [canonical skill](../skills/slopiquette/SKILL.md). Load a linked example only when it helps the task.
+- **You can manage local skills.** If the user requested persistent setup, use the supported skill or plugin route below and preserve unrelated settings. Verify that the host can discover the installed skill before reporting success.
+- **Only the user can change settings.** Apply the instructions here. If they requested persistence, give the one action their host requires, such as uploading the [skill ZIP](https://github.com/AlduCor/slopiquette/releases/latest) or adding the [portable instructions](../snippets/custom-instructions.txt) to saved instructions.
+- **You cannot fetch files or save settings.** Use the guidance already in the pasted prompt for this chat. Say so briefly if setup status matters. Never ask for a GitHub token in the conversation.
 
-A useful result should make the request clearer, flag any missing owner or timing, and avoid making up either. The result depends on the agent, its instructions and the information supplied. Installation does not guarantee the skill runs on every message.
-
-Offer two ordinary-language choices after installation: **Check this draft** and **Teach me as we go**. Explain that automatic use depends on the host. Give removal instructions beside setup instructions.
+If the prompt came with a draft or question, return the useful work. If it came alone, confirm briefly what is active and invite the first task.
 
 ## Native plugin
 
@@ -48,7 +47,7 @@ The portable manifest and `.cursor-plugin/plugin.json` both target documented fo
 
 Copy `snippets/custom-instructions.txt` into the tool's saved instructions if it supports them. Otherwise paste it into the current conversation, followed by your draft. In that case it applies to that conversation, not every future chat. Save a copy of existing instructions before adding this block. Remove only the Slopiquette block to undo it.
 
-Label this route “Use with any chat assistant”, not “Install plugin”. Include ChatGPT, Gemini and Copilot in the tool chooser, but do not claim an unsupported native integration.
+This route works for assistants that accept pasted text, including ChatGPT, Gemini and Copilot.
 
 ## Other agents and developer setup
 
