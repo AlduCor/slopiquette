@@ -29,3 +29,13 @@ The user rejected the padded language. Replaced the opening with “Read it befo
 Aldu clarified that the remedy is better agent behaviour, not telling people to read AI output. The main page now explains downstream work, cites the three research findings, offers the skill and prompt, and links resources and an example-contribution form. The canonical skill now establishes recipient/action/evidence and handles prompt-versus-answer handovers. Full English details stay behind disclosures. The 11 short-guide translations have updated agent-focused framing; they remain partial, unreviewed translations rather than full copies of the English page.
 
 `npm run check` on kreef passes all four interaction tests, the static build and packaging. Browser confirms the new opening and copying the revised prompt. Mobile width check reports no horizontal overflow. Research is self-reported; skill installation by every native host remains unverified and public release remains pending.
+
+## Unified product and localisation rebuild
+
+Supersedes earlier page/translation screenshots and checks. One canonical `site-template.html` renders identical structures in 12 languages from complete dictionaries. The old short-guide generator/dictionary has been retired. The main interaction is setup; detailed checks live in the canonical skill. Removed the page's 14-example UI while retaining the method and patterns in the skill repository. There is no language explainer section.
+
+`npm run check` on kreef: exit 0, seven tests. Tests cover preference precedence, blocked storage, explicit shared URLs, regional matching, all 12 rendered structures and translations, setup disclosure, eight tool routes through the agent API, prompt copy, current-language sharing and clipboard recovery. `git diff --check`: exit 0.
+
+Browser: root entry resolves to English; choosing Afrikaans changes the page and URL; returning to root remembers Afrikaans. Arabic at 390px uses RTL, has no horizontal overflow, and opens translated setup. Desktop rendering visually inspected; Arabic phone layout measured and setup exercised. The last mobile screenshot/viewport-restoration call timed out, so final mobile screenshot evidence is incomplete. Translation wording remains AI-drafted pending native-speaker review before public launch. The canonical skill ZIP and external source documentation are shared artifacts, not separately translated packages.
+
+The initial native-host installation limitations remain: packages are prepared, but universal native compatibility and public marketplace listing are not claimed. The GitHub repository remains private and public deployment has not happened.

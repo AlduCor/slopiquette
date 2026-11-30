@@ -1,8 +1,8 @@
-import '@ui-sdk/web/tabs';
 import '@ui-sdk/web/accordion';
 import '@ui-sdk/web/select';
 import '@ui-sdk/web/button';
 import { createAgent, registerTools } from '@ui-sdk/web/agent';
+import { localizedPath, shareUrl } from './language.js';
 
 const status = document.querySelector('#status');
 let noticeTimer;
@@ -42,7 +42,13 @@ function showRoute(value) {
 chooser?.addEventListener('valuechange', event => showRoute(event.detail.value));
 if (chooser) showRoute(chooser.value ?? 'chatgpt');
 document.querySelector('#share')?.addEventListener('action', event => {
-  event.detail.waitUntil(copy(document.querySelector('#share-message').textContent));
+  const message = document.querySelector('#share-message').textContent.trim();
+  event.detail.waitUntil(copy(`${message} ${shareUrl(location.origin, document.documentElement.lang)}`));
+});
+document.querySelector('#language')?.addEventListener('valuechange', event => {
+  const code = event.detail.value;
+  try { localStorage.setItem('slopiquette.language', code); } catch {}
+  location.assign(localizedPath(code, location.hash));
 });
 export const agent = createAgent();
 registerTools(agent, { allow: step => !step.confirm });

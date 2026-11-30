@@ -1,13 +1,11 @@
-# Translations
+# Localisation
 
-The English full workshop lives at `/`. Eleven translated short guides live at stable language paths: `/af/`, `/nl/`, `/de/`, `/fr/`, `/es/`, `/pt-BR/`, `/ar/`, `/hi/`, `/zh-Hans/`, `/ja/`, `/id/`. Each includes an example, three habits and a translated prompt usable in any assistant. These are AI translation drafts, visibly labelled as awaiting native-speaker review. The 14-pattern library, research notes and native installation instructions currently link to English.
+Every language uses `site-template.html`. `locales/site.json` supplies complete dictionaries for English, Afrikaans, Dutch, German, French, Spanish, Brazilian Portuguese, Arabic, Hindi, Simplified Chinese, Japanese and Indonesian. Builds fail on missing or extra keys. There are no abbreviated language editions.
 
-## Add or improve a language
+The unqualified root URL negotiates language from a saved manual override, then the browser's ordered preferences, then English. Explicit language URLs always win, so a shared `/af/` link stays Afrikaans even when the recipient's browser prefers English. The header picker changes the locale URL and remembers the choice. Sharing uses the active language URL, without fragments or tracking parameters. Blocked storage does not prevent navigation. Without JavaScript the English root and every explicit locale remain readable; language links remain available in the no-script fallback.
 
-Edit `locales/guides.json`. Copy an existing entry, use a BCP 47 language code, and translate every field. Keep the `rules` array at three items. Use `dir: rtl` for right-to-left languages. Use the language's own name, not a flag. Preserve meaning rather than word order. Keep the same dates and request in the example. Preserve uncertainty and the instruction not to send or publish on the user's behalf.
+Portuguese variants fall back to Brazilian Portuguese; Simplified Chinese variants match `zh-Hans`. Traditional Chinese is not silently relabelled as Simplified Chinese: it falls through to the next preference or English. Arabic sets `dir=rtl`. Native language names appear in the picker.
 
-Build with `npm run build` on kreef or CI. This generates plain HTML, so every translation is readable without JavaScript. No translation API, browser-language redirect, cookies or translation tracking is used. The reader chooses their language; links can be shared directly.
+Translate every dictionary value except proper names and code, preserve the claim's scope and uncertainty, and keep prompt intent consistent. The command and downloadable canonical skill are shared agent artifacts; they work with the user's language as directed in the skill. External resources keep their original titles and may be in English.
 
-Review the page at phone and desktop widths, test the copy button, and have a native speaker review meaning, warmth, local idiom and the assistant instructions. Record that review in the pull request before changing the review notice. Never label an unreviewed translation as reviewed.
-
-Further coverage should prioritize native-speaker contributions, including isiZulu, isiXhosa and other South African languages, alongside additional widely used languages. Full-library translation is a separate remaining task; short-guide coverage must not be described as full-site translation.
+These translations were drafted with AI and still require native-speaker review before public launch. Record reviewer evidence in the PR. Translation provenance is maintained here, not as an explanation of localisation in the visitor's reading path.

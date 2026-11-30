@@ -13,6 +13,7 @@ for (const key of Object.getOwnPropertyNames(window).filter(key => /^HTML.*Eleme
   Object.defineProperty(globalThis, key, { value: window[key], configurable: true });
 }
 globalThis.CSS = { supports: () => false, escape: text => String(text).replace(/[^a-zA-Z0-9_-]/g, char => `\\${char.codePointAt(0).toString(16)} `) };
+Object.defineProperty(globalThis, 'location', { value: window.location, configurable: true });
 Object.defineProperty(globalThis, 'navigator', { value: window.navigator, configurable: true });
 globalThis.__UI_SDK_STRICT__ = true;
 HTMLElement.prototype.showPopover = function () {};
@@ -41,58 +42,39 @@ const { agent } = await import('../src/app.js');
 const settle = () => new Promise(resolve => setTimeout(resolve, 50));
 await settle();
 
-test('rewrite tabs preserve keyboard focus and show the matching panel', async () => {
-  const before = document.querySelector('ui-tabs-tab[value="before"] button');
-  before.focus();
-  before.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowRight', bubbles: true, cancelable: true }));
-  await settle();
-  assert.equal(document.querySelector('ui-tabs').value, 'after');
-  assert.equal(document.activeElement.textContent, 'After');
-  assert.equal(document.querySelector('#after').hidden, false);
-  assert.equal(document.querySelector('#before').hidden, true);
-  document.activeElement.dispatchEvent(new KeyboardEvent('keydown', { key: 'ArrowLeft', bubbles: true, cancelable: true }));
-  await settle();
-  assert.equal(document.querySelector('ui-tabs').value, 'before');
+test('setup disclosure reveals the tool chooser and can be closed', async () => {
+  const root = [...document.querySelectorAll('ui-accordion')].find(el => el.getAttribute('aria-label') === 'Set up my AI');
+  const button = root.querySelector('button');
+  button.click(); await settle();
+  assert.equal(button.getAttribute('aria-expanded'), 'true');
+  assert.equal(root.querySelector('ui-accordion-panel').hidden, false);
+  button.click(); await settle();
+  assert.equal(button.getAttribute('aria-expanded'), 'false');
 });
 
-test('all pattern disclosures open and close through their buttons', async () => {
-  for (const item of document.querySelectorAll('.pattern')) {
-    const button = item.querySelector('button');
-    button.click();
-    await settle();
-    assert.equal(button.getAttribute('aria-expanded'), 'true');
-    assert.equal(item.querySelector('ui-accordion-panel').hidden, false);
-    button.click();
-    await settle();
-    assert.equal(button.getAttribute('aria-expanded'), 'false');
-  }
-});
-
-test('agent actions use the same tool routing and clipboard handlers', async () => {
-  const snapshot = agent.snapshot().filter(entry => !entry.offPage && entry.actions?.length);
-  for (const entry of snapshot) assert.ok(entry.label, `${entry.component} is unnamed`);
-  for (const label of ['Compare the rewrite', 'I use', 'Copy instructions', 'Copy sample prompt', 'Copy workshop message']) {
-    assert.ok(snapshot.some(entry => entry.label === label), `${label} missing`);
-  }
+test('agent can open setup, choose every tool and copy the actual prompt', async () => {
   for (const [label, route] of [['Codex', 'agent'], ['Claude / Cowork', 'claude'], ['Gemini', 'chat'], ['Copilot', 'chat'], ['Cursor', 'agent'], ['Claude Code', 'agent'], ['Another assistant', 'chat'], ['ChatGPT', 'chat']]) {
     const result = await agent.act({ steps: [{ ref: 'I use', action: 'setValue', args: [label] }] });
     assert.equal(result.ok, true, result.error?.message);
     await settle();
-    assert.equal(document.querySelector(`[data-route="${route}"]`).hidden, false);
     for (const panel of document.querySelectorAll('[data-route]')) {
       assert.equal(panel.hidden, panel.dataset.route !== route && !(route === 'claude' && panel.dataset.route === 'chat'));
     }
   }
-  for (const [label, id] of [['Copy instructions', 'instructions'], ['Copy sample prompt', 'sample'], ['Copy workshop message', 'share-message']]) {
-    const result = await agent.act({ steps: [{ ref: label, action: 'press' }] });
-    assert.equal(result.ok, true, result.error?.message);
-    assert.equal(clipboard, document.getElementById(id).textContent.trim());
-  }
+  const result = await agent.act({ steps: [{ ref: 'Copy instructions', action: 'press' }] });
+  assert.equal(result.ok, true, result.error?.message);
+  assert.equal(clipboard, document.querySelector('#instructions').textContent.trim());
 });
 
-test('clipboard failure gives a visible recovery message', async () => {
+test('sharing includes the current language and excludes tracking or fragments', async () => {
+  const result = await agent.act({ steps: [{ ref: 'Copy link', action: 'press' }] });
+  assert.equal(result.ok, true, result.error?.message);
+  assert.equal(clipboard, document.querySelector('#share-message').textContent.trim() + ' https://slopiquette.test/en/');
+});
+
+test('clipboard denial gives a localized recovery message', async () => {
   navigator.clipboard.writeText = async () => { throw new Error('Denied'); };
-  document.querySelector('[data-copy="sample"] button').click();
+  document.querySelector('[data-copy="instructions"] button').click();
   await settle();
-  assert.match(document.querySelector('#status').textContent, /Select the text/);
+  assert.equal(document.querySelector('#status').textContent, document.body.dataset.copyFailed);
 });

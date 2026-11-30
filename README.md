@@ -37,4 +37,4 @@ Built with [Vercel UI SDK](https://github.com/vercel-labs/ui), pinned to `0.1.0-
 
 Run `npm ci --ignore-scripts` then `npm run check` on kreef or in CI. This runs the interaction tests, builds the static pages and bundle, and packages downloads. Do not run build/test workloads on the laptop.
 
-Twelve language entry points: the English full workshop plus eleven translated short guides. Translation drafts are visibly marked for native review; see [translation scope and contribution guide](docs/translations.md).
+One site in twelve languages, generated from one template. Browser-language negotiation, a remembered manual override and language-preserving share links are built in. Translation review status and contribution guidance are in [localisation](docs/translations.md).
