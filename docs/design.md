@@ -26,3 +26,7 @@ UI SDK Web Components own tabs, accordion, select and button behavior. Keyboard 
 Checked the current `murmur-brain/style/design.md`, `style/motion.md` and `practices/toolkit.md`. Project branding stays standalone. Apply the shared interaction principles: every animation needs a job, keyboard actions are instant, hover is limited to fine pointers, and feedback timers pause while the page is hidden. This reading surface needs no continuous animation or pause control. Removed the tab entrance animation and spatial button press; selected tabs and pressed controls still give immediate visual feedback. This supersedes Taste's minimum-animation and photography quotas for this page.
 
 The shared shadcn lint requirement targets Tailwind 4 plus React/Vue/Svelte. This project uses plain HTML/CSS and UI SDK Web Components, so that lint does not cover its UI. Keep this applicability gap explicit rather than adding an unrelated framework to satisfy the tooling name. Functional checks remain in CI; browser accessibility and visual inspection remain necessary.
+
+## Current reader journey
+
+The user's latest direction supersedes the earlier editing-workshop opening. Start with a short welcome, explain the cost of unactionable output, cite the evidence, and offer the skill/prompt as the remedy. The person specifies the recipient, intended action and context. Detailed quality checks belong in the agent. Use a narrow reading column, compact headings and optional setup/examples. Do not return to “read before sending” as the central behaviour change.

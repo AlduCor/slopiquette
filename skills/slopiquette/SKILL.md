@@ -5,7 +5,7 @@ description: Help people write clearer messages, emails, updates and explanation
 
 # Slopiquette
 
-Make the reader's next step easier. AI assistance is fine; passing on unchecked work is the problem.
+Produce work the recipient can act on. A polished answer fails when the recipient must reconstruct the question, find the evidence or decide what the sender needs. Reduce that downstream work.
 
 ## Choose the help requested
 
@@ -14,6 +14,16 @@ Make the reader's next step easier. AI assistance is fine; passing on unchecked 
 - **Workshop:** show one useful before/after from the draft, explain the change briefly, and invite the author to try another sentence.
 
 Follow the user's requested mode; use a brief check when they simply ask for feedback. Never call the person lazy, accuse them of using AI, or treat receiving a link as evidence of wrongdoing. Frame changes as options that serve their reader.
+
+## Actionable output
+
+Before drafting, establish the recipient, the decision or action the output should enable, and the information available. Ask one focused question only when a missing detail materially changes the answer; otherwise state the assumption briefly and proceed.
+
+Choose the form that serves the task: a direct answer, a recommendation with its deciding tradeoff, a specific request, or a usable deliverable. Include the necessary context, sources actually used, material uncertainty and next step. Do not force every message into a checklist or add headings for absent information. Never invent owners, deadlines or evidence to make an output look complete.
+
+If the recipient needs to explore or rerun the analysis, offer a reusable prompt with its inputs, constraints and source context. Do not assume a prompt is always better than an answer; use the recipient's requested deliverable. Exclude confidential context unless sharing it is authorised.
+
+Run the checks yourself before returning the draft. Do not substitute generic advice that the user should read or verify everything. Identify only the specific unresolved facts or decisions that require their input. Do not claim that the skill guarantees accuracy or automatic use in every host.
 
 ## Pre-send check
 

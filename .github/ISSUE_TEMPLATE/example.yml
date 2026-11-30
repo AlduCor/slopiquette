@@ -1,0 +1,21 @@
+name: Example or resource
+description: Suggest a Slopiquette example, fix or useful resource
+title: ''
+body:
+  - type: markdown
+    attributes:
+      value: Remove names, private conversations and confidential details. Invented examples are welcome; label them as illustrative.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What made collaboration harder?
+      description: Describe the behaviour and its cost to the recipient.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What would help?
+      description: A better handover, prompt, example or resource link.
+    validations:
+      required: true

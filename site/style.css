@@ -49,3 +49,19 @@ ui-select-trigger button>span[aria-hidden]{font-size:0}ui-select-trigger button>
 /* Shared brain: instant reading controls; hover only where hover exists. */
 @media(hover:hover) and (pointer:fine){button:hover,.button:hover{background:var(--ink)}nav a:hover{text-decoration:underline}ui-select-item:hover{background:var(--ink);color:var(--white)}}
 button:active,.button:active{filter:brightness(.9)}
+/* A short note to the reader; detailed checks belong to the agent. */
+.reader-page .wrap{max-width:820px}
+.reader-page h1{font-size:clamp(4rem,10vw,6rem)}
+.reader-page h2{font-size:clamp(1.75rem,4vw,2.25rem);margin-bottom:20px;letter-spacing:-.02em}
+.reader-page .hero{padding-block:36px 20px}
+.reader-page .intro{font-size:var(--lead);max-width:42ch}
+.reader-page p{max-width:65ch}
+.reader-page .reader-evidence,.reader-page .human-check,.reader-page .resources,.reader-page .contribute{padding-block:28px}
+.reader-page ul{padding-inline-start:1.25rem}.reader-page li{padding-block:6px;max-width:64ch}
+.reader-page .setup{padding-block:40px;margin-block:24px}
+.reader-page pre{padding:24px;font-size:1.05rem;max-width:65ch}
+.reader-page .share{display:block;padding-block:32px}.reader-page .share h2{max-width:none}.reader-page .share p{margin-block:20px}
+.reader-page .workshop{padding-block:20px;margin-top:30px}.reader-page .patterns{padding-block:16px}
+.reader-page .pattern-list{margin-inline-start:0}.reader-page .split{grid-template-columns:1fr;gap:12px}
+.reader-page .demo p{font-size:var(--body)}.reader-page ui-accordion-header h2{margin:0}
+.reader-page .languages{padding-block:32px}.reader-page footer{padding-block:24px}.reader-page .install{padding-block:12px}

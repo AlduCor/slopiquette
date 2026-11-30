@@ -23,3 +23,9 @@
 ## Copy correction after review
 
 The user rejected the padded language. Replaced the opening with “Read it before you send it.” Reduced habits to three direct checks, shortened saved instructions, removed the statistics presentation from the main path, and collapsed the 14-example library. Research notes remain available. Updated translated headings and removed welcome padding. Four interaction tests passed after the structural edit; the final translation/static build passed. Browser verified the final opening and nested example disclosure. Earlier taste screenshots/report describe the pre-cut revision and must not be treated as final visual evidence.
+
+## Actionable-output revision
+
+Aldu clarified that the remedy is better agent behaviour, not telling people to read AI output. The main page now explains downstream work, cites the three research findings, offers the skill and prompt, and links resources and an example-contribution form. The canonical skill now establishes recipient/action/evidence and handles prompt-versus-answer handovers. Full English details stay behind disclosures. The 11 short-guide translations have updated agent-focused framing; they remain partial, unreviewed translations rather than full copies of the English page.
+
+`npm run check` on kreef passes all four interaction tests, the static build and packaging. Browser confirms the new opening and copying the revised prompt. Mobile width check reports no horizontal overflow. Research is self-reported; skill installation by every native host remains unverified and public release remains pending.
