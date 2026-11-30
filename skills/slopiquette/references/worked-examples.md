@@ -81,3 +81,13 @@ This transfers the method without including last week’s private tickets. If th
 **Keep it.** The update already lets visitors choose an entrance. Adding an action owner or asking everyone to confirm receipt creates work.
 
 > Check this update from the reader’s point of view. Keep it as written if they already have what they need.
+
+## Repairing an answer someone already used
+
+**Brief.** A sender reported 30 open requests and recommended a weekend shift for anything above 25. A colleague spots duplicate rows. The corrected count is 18 distinct open requests.
+
+**Recipient.** “Could you count distinct request IDs? I’m using this to decide whether to book the weekend shift.”
+
+**Sender.** “I counted rows twice. There are 18 open requests, below our threshold of 25. I withdraw my recommendation for the weekend shift.” If the shift was already booked, ask whoever controls the rota whether it can still be changed.
+
+> Correct my earlier message using the revised facts. State what changed and whether the original recommendation still holds. Give me a draft to send to the people relying on it.

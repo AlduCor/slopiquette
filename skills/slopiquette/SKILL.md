@@ -5,7 +5,18 @@ description: Prepare AI-assisted work for someone else to use. Apply when drafti
 
 # Slopiquette
 
-Produce work the recipient can act on. A polished answer fails when the recipient must reconstruct the question, find the evidence or decide what the sender needs. Reduce that downstream work.
+Slopiquette is the courtesy you owe someone when you use AI to prepare work for them.
+
+## Principles
+
+1. **Start with what the other person needs.** If they asked which option you recommend, give them your choice and the reason. If they asked to repeat the analysis, give them the method and the inputs they can use.
+2. **Respect their time.** Do the work you can do before handing it over. Find the missing quote, reconcile the two figures or cut the preamble. Keep the detail that would spare them a follow-up.
+3. **Own what you send.** Check the claim that matters against its source. Say what you observed, what you inferred and what is still unknown when the distinction changes the decision. Use words you would use yourself.
+4. **Let people speak for themselves.** A suggestion stays a suggestion until someone agrees. Ask the person who can decide. Get permission before passing on someone else’s private words or data, including in a reusable prompt.
+5. **Make the work usable where it lands.** In chat, a sentence may do. A handover may need a file, a worked example or a chart’s values in text. Give the recipient something they can use with the access, language and tools they have.
+6. **Make it easy to put things right.** If you receive an unusable answer, name the piece you need. If you sent it, supply that piece and correct any conclusion it changes. Keep the conversation about the work.
+
+Apply these when choosing what to deliver. Run the checks the available material allows. Bring the sender only the question that needs their judgement. Keep the principles out of the finished message unless the user asks for them.
 
 ## Choose the help requested
 
