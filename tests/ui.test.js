@@ -1,12 +1,15 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { JSDOM } from 'jsdom';
+import { JSDOM, VirtualConsole } from 'jsdom';
 
 const html = await readFile(new URL('../site/index.html', import.meta.url), 'utf8');
-const dom = new JSDOM(html, { url: 'https://slopiquette.test', pretendToBeVisual: true });
+const browserErrors = [];
+const virtualConsole = new VirtualConsole();
+virtualConsole.on('jsdomError', error => browserErrors.push(error.message));
+const dom = new JSDOM(html, { url: 'https://slopiquette.test', pretendToBeVisual: true, virtualConsole });
 const { window } = dom;
-for (const key of ['AbortController', 'AbortSignal', 'window', 'document', 'HTMLElement', 'HTMLButtonElement', 'HTMLInputElement', 'HTMLSelectElement', 'Element', 'Node', 'Document', 'ShadowRoot', 'CustomEvent', 'Event', 'KeyboardEvent', 'MouseEvent', 'MutationObserver', 'customElements', 'getComputedStyle', 'requestAnimationFrame', 'cancelAnimationFrame', 'DOMRect', 'CSS']) {
+for (const key of ['AbortController', 'AbortSignal', 'window', 'document', 'HTMLElement', 'HTMLButtonElement', 'HTMLInputElement', 'HTMLSelectElement', 'Element', 'Node', 'NodeFilter', 'Document', 'ShadowRoot', 'CustomEvent', 'Event', 'KeyboardEvent', 'MouseEvent', 'MutationObserver', 'customElements', 'getComputedStyle', 'requestAnimationFrame', 'cancelAnimationFrame', 'DOMRect', 'CSS']) {
   if (window[key]) Object.defineProperty(globalThis, key, { value: typeof window[key] === 'function' && ['getComputedStyle', 'requestAnimationFrame', 'cancelAnimationFrame'].includes(key) ? window[key].bind(window) : window[key], configurable: true });
 }
 for (const key of Object.getOwnPropertyNames(window).filter(key => /^HTML.*Element$/.test(key))) {
@@ -20,6 +23,8 @@ HTMLElement.prototype.showPopover = function () {};
 HTMLElement.prototype.hidePopover = function () {};
 Element.prototype.getAnimations = () => [];
 Element.prototype.scrollIntoView = () => {};
+Element.prototype.scrollTo = () => {};
+Element.prototype.scrollBy = () => {};
 Element.prototype.checkVisibility = () => true;
 Element.prototype.getClientRects = () => [];
 document.elementFromPoint = () => null;
@@ -112,3 +117,21 @@ test('clipboard denial gives a localized recovery message', async () => {
   await settle();
   assert.equal(document.querySelector('#status').textContent, document.body.dataset.copyFailed);
 });
+
+
+test('agent can navigate comparisons with both transcripts available', async () => {
+  assert.equal(document.querySelector('#example-fix'), null);
+  for (const [index, label] of ['Essay', 'Email', 'Work chat', 'Image'].entries()) {
+    const navigation = await agent.act({ steps: [{ ref: label, action: 'press' }] });
+    assert.equal(navigation.ok, true, navigation.error?.message);
+    await settle();
+    assert.equal(document.querySelector('#example-position').textContent, `${index + 1} / 4`);
+    const slide = document.querySelectorAll('[data-blossom-slide]')[index];
+    assert.equal(slide.inert, false);
+    const transcript = slide.querySelector('[data-readable]');
+    assert.ok(transcript.textContent.includes(transcript.dataset.before));
+    assert.ok(transcript.textContent.includes(transcript.dataset.after));
+  }
+});
+
+test('custom elements initialise without browser errors', () => { assert.deepEqual(browserErrors, []); });

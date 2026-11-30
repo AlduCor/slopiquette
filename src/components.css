@@ -1,0 +1,25 @@
+@layer theme, base, components, utilities;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' layer(utilities);
+@source './components';
+@source './example-scenes.jsx';
+@theme inline {
+  --color-background: #ffffff;
+  --color-foreground: #292c30;
+  --color-ring: #275bc1;
+  --color-destructive: #ad3040;
+  --color-accent: #edf2fa;
+  --color-accent-foreground: #304a70;
+  --animate-blink-cursor: blink-cursor 1s step-end infinite;
+  @keyframes blink-cursor { 50% { opacity: 0; } }
+
+  --color-card: #ffffff;
+  --color-card-foreground: #292c30;
+  --color-muted: #eff1f3;
+  --color-muted-foreground: #515b67;
+  --color-border: #d9dde2;
+  --color-primary: #275bc1;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #edf2fa;
+  --color-secondary-foreground: #304a70;
+}

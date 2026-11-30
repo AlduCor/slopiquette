@@ -48,6 +48,9 @@ test('every locale renders the same complete site with local controls and share 
     const current=[...doc.querySelectorAll('main *')].map(el=>el.tagName);
     structure ??= current; assert.deepEqual(current,structure,`${code} drifted from the shared template`);
     assert.equal(doc.querySelectorAll('#languages,.short-guide').length,0);
+    assert.equal(doc.querySelectorAll('[data-blossom-slide]').length,4);
+    assert.equal(doc.querySelectorAll('[data-word]').length,4);
+    assert.ok([...doc.querySelectorAll('[data-readable]')].every(el => el.dataset.before && el.dataset.after));
     assert.ok([...doc.querySelectorAll('button')].every(button=>button.textContent.trim()));
   }
 });

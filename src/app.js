@@ -4,6 +4,7 @@ import '@ui-sdk/web/button';
 import '@ui-sdk/web/tabs';
 import '@ui-sdk/web/popover';
 import { createAgent, registerTools } from '@ui-sdk/web/agent';
+import { mountExamples } from './examples.js';
 import { localizedPath, shareUrl } from './language.js';
 
 const status = document.querySelector('#status');
@@ -77,5 +78,6 @@ document.querySelector('#language')?.addEventListener('valuechange', event => {
   try { localStorage.setItem('slopiquette.language', code); } catch {}
   location.assign(localizedPath(code, location.hash));
 });
+mountExamples(document.querySelector('#examples'));
 export const agent = createAgent();
 registerTools(agent, { allow: step => !step.confirm });
