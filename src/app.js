@@ -1,6 +1,8 @@
 import '@ui-sdk/web/accordion';
 import '@ui-sdk/web/select';
 import '@ui-sdk/web/button';
+import '@ui-sdk/web/tabs';
+import '@ui-sdk/web/popover';
 import { createAgent, registerTools } from '@ui-sdk/web/agent';
 import { localizedPath, shareUrl } from './language.js';
 
@@ -41,9 +43,34 @@ function showRoute(value) {
 }
 chooser?.addEventListener('valuechange', event => showRoute(event.detail.value));
 if (chooser) showRoute(chooser.value ?? 'chatgpt');
-document.querySelector('#share')?.addEventListener('action', event => {
-  const message = document.querySelector('#share-message').textContent.trim();
-  event.detail.waitUntil(copy(`${message} ${shareUrl(location.origin, document.documentElement.lang)}`));
+const share = document.querySelector('#share');
+const shareMessage = document.querySelector('#share-message').textContent.trim();
+const url = shareUrl(location.origin, document.documentElement.lang);
+for (const link of document.querySelectorAll('[data-share]')) {
+  const target = new URL(link.href);
+  const key = link.dataset.share;
+  if (key === 'text') target.searchParams.set('text', `${shareMessage} ${url}`);
+  else {
+    target.searchParams.set(key, url);
+    if (key === 'url' && target.hostname === 'x.com') target.searchParams.set('text', shareMessage);
+  }
+  link.href = target.href;
+}
+let sharing = false;
+share?.addEventListener('openchange', event => {
+  if (!event.detail.value || event.detail.reason !== 'trigger-press' || !navigator.share) return;
+  event.preventDefault();
+  if (sharing) return;
+  sharing = true;
+  // Call synchronously: native sharing requires the original user activation.
+  try {
+    Promise.resolve(navigator.share({ title: 'Slopiquette', text: shareMessage, url }))
+      .catch(error => { if (error.name !== 'AbortError') share.open = true; })
+      .finally(() => { sharing = false; });
+  } catch {
+    sharing = false;
+    share.open = true;
+  }
 });
 document.querySelector('#language')?.addEventListener('valuechange', event => {
   const code = event.detail.value;

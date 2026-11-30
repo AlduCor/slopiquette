@@ -6,7 +6,7 @@ import { JSDOM } from 'jsdom';
 const html = await readFile(new URL('../site/index.html', import.meta.url), 'utf8');
 const dom = new JSDOM(html, { url: 'https://slopiquette.test', pretendToBeVisual: true });
 const { window } = dom;
-for (const key of ['window', 'document', 'HTMLElement', 'HTMLButtonElement', 'HTMLInputElement', 'HTMLSelectElement', 'Element', 'Node', 'Document', 'ShadowRoot', 'CustomEvent', 'Event', 'KeyboardEvent', 'MouseEvent', 'MutationObserver', 'customElements', 'getComputedStyle', 'requestAnimationFrame', 'cancelAnimationFrame', 'DOMRect', 'CSS']) {
+for (const key of ['AbortController', 'AbortSignal', 'window', 'document', 'HTMLElement', 'HTMLButtonElement', 'HTMLInputElement', 'HTMLSelectElement', 'Element', 'Node', 'Document', 'ShadowRoot', 'CustomEvent', 'Event', 'KeyboardEvent', 'MouseEvent', 'MutationObserver', 'customElements', 'getComputedStyle', 'requestAnimationFrame', 'cancelAnimationFrame', 'DOMRect', 'CSS']) {
   if (window[key]) Object.defineProperty(globalThis, key, { value: typeof window[key] === 'function' && ['getComputedStyle', 'requestAnimationFrame', 'cancelAnimationFrame'].includes(key) ? window[key].bind(window) : window[key], configurable: true });
 }
 for (const key of Object.getOwnPropertyNames(window).filter(key => /^HTML.*Element$/.test(key))) {
@@ -66,10 +66,44 @@ test('agent can open setup, choose every tool and copy the actual prompt', async
   assert.equal(clipboard, document.querySelector('#instructions').textContent.trim());
 });
 
-test('sharing includes the current language and excludes tracking or fragments', async () => {
-  const result = await agent.act({ steps: [{ ref: 'Copy link', action: 'press' }] });
+test('header tabs expose resources and contributions through the agent', async () => {
+  for (const [label, value] of [['Resources','resources'], ['Contribute','contribute'], ['Slopiquette','home']]) {
+    const result = await agent.act({ steps: [{ ref: 'Slopiquette', action: 'setValue', args: [label] }] });
+    assert.equal(result.ok, true, result.error?.message);
+    await settle();
+    assert.equal(document.querySelector(`ui-tabs-panel[value="${value}"]`).hidden, false);
+  }
+});
+
+test('sharing opens social destinations with the current language', async () => {
+  const result = await agent.act({ steps: [{ ref: 'Share', action: 'press' }] });
   assert.equal(result.ok, true, result.error?.message);
-  assert.equal(clipboard, document.querySelector('#share-message').textContent.trim() + ' https://slopiquette.test/en/');
+  await settle();
+  assert.equal(document.querySelector('#share').open, true);
+  for (const link of document.querySelectorAll('[data-share]')) {
+    const destination = new URL(link.href);
+    assert.ok(destination.searchParams.get(link.dataset.share).includes('https://slopiquette.test/en/'));
+  }
+  document.querySelector('#share').open = false;
+  await settle();
+});
+
+test('native sharing preserves locale, cancellation is silent, failures reveal social links', async () => {
+  const share = document.querySelector('#share');
+  let payload;
+  Object.defineProperty(navigator, 'share', { configurable: true, value: async data => { payload = data; } });
+  const button = share.querySelector('button');
+  button.click(); await settle();
+  assert.equal(payload.url, 'https://slopiquette.test/en/');
+  assert.equal(share.open, false);
+  Object.defineProperty(navigator, 'share', { configurable: true, value: async () => { throw new DOMException('Cancelled', 'AbortError'); } });
+  button.click(); await settle();
+  assert.equal(share.open, false);
+  Object.defineProperty(navigator, 'share', { configurable: true, value: async () => { throw new Error('Unavailable'); } });
+  button.click(); await settle();
+  assert.equal(share.open, true);
+  share.open = false;
+  delete navigator.share;
 });
 
 test('clipboard denial gives a localized recovery message', async () => {

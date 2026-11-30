@@ -38,6 +38,10 @@ test('every locale renders the same complete site with local controls and share 
     assert.equal(doc.documentElement.lang,code);
     assert.equal(doc.documentElement.dir,code==='ar'?'rtl':'ltr');
     assert.equal(doc.querySelector('#instructions').textContent,locales[code].prompt);
+    assert.equal(doc.querySelector('meta[property="og:url"]').content, `https://slopiquette.com/${code}/`);
+    assert.equal(doc.querySelector('meta[property="og:image"]').content, `https://slopiquette.com/og/${code}.png`);
+    assert.equal(doc.querySelector('meta[property="og:description"]').content, locales[code].ogDescription);
+    assert.equal(doc.querySelector('meta[name="twitter:card"]').content, 'summary_large_image');
     assert.equal(doc.querySelector('#share-message').textContent,locales[code].shareMessage);
     assert.equal(doc.querySelector('#language').getAttribute('default-value'),code);
     assert.equal(doc.querySelectorAll('#language ui-select-item').length,supported.length);

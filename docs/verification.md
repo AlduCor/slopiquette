@@ -39,3 +39,11 @@ Supersedes earlier page/translation screenshots and checks. One canonical `site-
 Browser: root entry resolves to English; choosing Afrikaans changes the page and URL; returning to root remembers Afrikaans. Arabic at 390px uses RTL, has no horizontal overflow, and opens translated setup. Desktop rendering visually inspected; Arabic phone layout measured and setup exercised. The last mobile screenshot/viewport-restoration call timed out, so final mobile screenshot evidence is incomplete. Translation wording remains AI-drafted pending native-speaker review before public launch. The canonical skill ZIP and external source documentation are shared artifacts, not separately translated packages.
 
 The initial native-host installation limitations remain: packages are prepared, but universal native compatibility and public marketplace listing are not claimed. The GitHub repository remains private and public deployment has not happened.
+
+## Header and social sharing
+
+- `npm run check` on kreef: exit 0; nine tests pass, including header tabs through the agent bridge, native share payload, silent cancellation, fallback on denied/unavailable sharing, encoded social links and all locale metadata.
+- `PLAYWRIGHT_PACKAGE=/Users/kreef/dev/pw/package.json node scripts/og-cards.mjs`: exit 0; 12 PNGs at 1200 × 630, with bounds checked. English, Arabic and Hindi cards visually inspected.
+- Browser: desktop header and main reading layout inspected; Resources and Contribute switch correctly. Phone-width English measured with no horizontal overflow. Native share was invoked in IAB but no system sheet was exposed to automation; device-native visual acceptance remains open. Native-share success/cancellation/failure paths were tested with stubs.
+- OG follows https://ogp.me/; native sharing follows https://developer.mozilla.org/en-US/docs/Web/API/Navigator/share. Real social crawler previews require an approved public deployment and remain unverified. No social post was submitted. Site and repository remain private.
+- Carousel concepts remain under review; no carousel was implemented in this change.
