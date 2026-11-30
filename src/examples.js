@@ -82,7 +82,7 @@ export function mountExamples(root) {
     stop();
     scenes[active]?.({ elapsed: states[active].elapsed, instant: reduced.matches || states[active].elapsed >= duration(active), playing: false, epoch: states[active].epoch });
     active = index;
-    if (announce) root.querySelector('#example-status').textContent = slides[active].querySelector('h3').textContent;
+    if (announce) root.querySelector('#example-status').textContent = slides[active].getAttribute('aria-label');
     schedule();
   }
   function navigate(index, event) {

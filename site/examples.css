@@ -1,14 +1,12 @@
 /* Storytelling lives inside the software windows. The reading page stays still. */
 .example-section{margin-block:64px 48px!important;--selection:#c6dcff;--editor-ink:#292c30;--editor-blue:#275bc1}
-.example-section>h2{font-size:1rem;font-weight:500;margin:0 0 20px}
 .example-picker{display:flex;gap:24px;border-bottom:1px solid #d9dde2}
 .example-picker button{background:transparent;color:#555c64;padding:10px 0 12px;font-size:16px;border-bottom:2px solid transparent;margin-bottom:-1px}
 .example-picker button[aria-current=true]{color:var(--editor-ink);border-color:var(--editor-ink)}
 .example-stage,.example-carousel,.example-slide{position:relative}
 .example-carousel{display:grid;grid-auto-flow:column;grid-auto-columns:100%;gap:24px;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;scrollbar-width:none}
 .example-carousel::-webkit-scrollbar{display:none}
-.example-slide{min-width:0;scroll-snap-align:start;padding-top:28px;color:var(--editor-ink)}
-.example-slide h3{font-size:24px;font-weight:500;line-height:1.25;letter-spacing:-.025em;margin:0 0 24px;text-wrap:balance}
+.example-slide{min-width:0;scroll-snap-align:start;padding-top:12px;color:var(--editor-ink)}
 .scene-frame{position:relative}
 .scene-host{height:466px;font-size:16px;line-height:1.5}
 .scene-host p{font-size:inherit;line-height:inherit;margin:0}
@@ -85,7 +83,7 @@
 /* Readable server-rendered fallback if scripts cannot load. */
 .mock-app{border:1px solid #d9dde2;padding:20px}.mock-toolbar{font-weight:bold}.mock-app .formatting{display:none}.mock-app .typed-message{white-space:pre-wrap}.mock-app .essay-sentence{font-size:24px}.mock-app .excess-poster{height:250px}.mock-app .poster-area{margin:20px 0}
 @media(hover:hover) and (pointer:fine){.example-motion button{opacity:0}.example-stage:hover .example-motion button,.example-motion button:focus-visible{opacity:1}}
-@media(max-width:600px){.example-section{margin-block:48px 32px!important}.example-picker{gap:20px}.example-picker button{font-size:14px}.example-slide h3{font-size:22px;margin-bottom:20px;min-height:55px}.scene-frame{position:relative}
+@media(max-width:600px){.example-section{margin-block:48px 32px!important}.example-picker{gap:20px}.example-picker button{font-size:14px}.scene-frame{position:relative}
 .scene-host{height:494px}.window-bar[data-slot=card-header]{padding-inline-start:16px}.window-chrome{display:none}.editor-tools{gap:15px;padding-inline:16px}.editor-document[data-slot=card-content]{padding:26px 20px}.scene-host .document-sentence{font-size:25px}.document-history[data-slot=card-footer]{padding:12px 16px;font-size:13px}.pinned-brief{padding:12px 16px;font-size:13px}.email-body[data-slot=card-content]{padding:20px;font-size:15px}.chat-thread[data-slot=card-content]{padding:18px 14px}.outgoing-message{margin-inline-start:30px;font-size:14px;padding:12px}.incoming-message{font-size:14px}.example-arrows{gap:0}.example-controls #example-fix button{padding:12px}.example-controls button{font-size:14px}.design-canvas[data-slot=card-content]{padding:20px}.example-controls{gap:4px}}
 @media(prefers-reduced-motion:reduce){.example-motion{display:none!important}}
 /* Compare the outputs directly; no state toggle or explanatory copy required. */

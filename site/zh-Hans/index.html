@@ -10,18 +10,15 @@
 <div data-route="agent"><p>用下面的命令从 GitHub 安装技能，按提示选择你的智能体。</p><pre id="command" dir="ltr">npx skills add AlduCor/slop-grenade --skill slopiquette</pre><ui-button data-copy="command"><button>复制命令</button></ui-button><p><a href="https://github.com/AlduCor/slop-grenade/tree/main/skills/slopiquette">GitHub 上的技能</a></p></div>
 <ui-accordion aria-label="查看指令"><ui-accordion-item value="prompt"><ui-accordion-header><h3><ui-accordion-trigger><button>查看指令</button></ui-accordion-trigger></h3></ui-accordion-header><ui-accordion-panel><pre id="instructions">请准备接收者能够使用的结果。明确内容给谁用、对方需要做什么决定或行动，以及有哪些信息。缺少关键背景时请提问。先给出答案、建议或具体请求。提供行动所需的背景和实际使用的来源，区分事实与假设。指出可能改变决定的信息缺口。不要编造证据、期限、负责人或已完成的工作。删除重复和空泛建议。保留我的语气，使用接收者的语言。如果对方需要自行分析，建议分享提示词和必要背景。直接交付可用结果。不要替我发送或发布。</pre></ui-accordion-panel></ui-accordion-item></ui-accordion><p>技能在你的助手中运行，适用该服务商的数据政策。</p>
 </ui-accordion-panel></ui-accordion-item></ui-accordion>
-<section id="examples" class="example-section" aria-labelledby="examples-heading" data-pause="暂停示例" data-resume="继续示例" data-replay="重播示例" data-fix="查看改进" data-original="查看原文" data-before-label="之前" data-better-label="改进后">
-<h2 id="examples-heading">我们以前也这样。</h2>
-<div class="example-picker" aria-label="我们以前也这样。"><ui-button data-example="0"><button aria-controls="example-carousel">作文</button></ui-button><ui-button data-example="1"><button aria-controls="example-carousel">邮件</button></ui-button><ui-button data-example="2"><button aria-controls="example-carousel">工作群聊</button></ui-button><ui-button data-example="3"><button aria-controls="example-carousel">图片</button></ui-button></div>
+<section id="examples" class="example-section" aria-label="示例" data-pause="暂停示例" data-resume="继续示例" data-replay="重播示例" data-fix="查看改进" data-original="查看原文" data-before-label="之前" data-better-label="改进后">
+<div class="example-picker" role="group" aria-label="示例"><ui-button data-example="0"><button aria-controls="example-carousel">作文</button></ui-button><ui-button data-example="1"><button aria-controls="example-carousel">邮件</button></ui-button><ui-button data-example="2"><button aria-controls="example-carousel">工作群聊</button></ui-button><ui-button data-example="3"><button aria-controls="example-carousel">图片</button></ui-button></div>
 <div class="example-stage" data-ui>
-<blossom-carousel id="example-carousel" class="example-carousel" tabindex="0" aria-label="我们以前也这样。">
-<article class="example-slide essay-slide" data-blossom-slide data-kind="essay" aria-labelledby="essay-title">
-<h3 id="essay-title">还记得同义词工具吗？</h3>
+<blossom-carousel id="example-carousel" class="example-carousel" tabindex="0" aria-label="示例">
+<article class="example-slide essay-slide" data-blossom-slide data-kind="essay" aria-label="作文">
 <div class="scene-frame"><div class="mock-app"><div class="mock-toolbar" aria-hidden="true"><span>作文</span><span class="formatting">B &nbsp; <i>I</i> &nbsp; <u>U</u></span></div><div class="essay-page" aria-hidden="true"><p class="essay-sentence">我们应该<span data-word="0" data-original="使用" data-replacement="运用">运用</span>简单的<span data-word="1" data-original="词语" data-replacement="语汇体系">语汇体系</span>来<span data-word="2" data-original="说明" data-replacement="阐释">阐释</span>我们的<span data-word="3" data-original="想法" data-replacement="概念化构想">概念化构想</span>。</p><div class="synonym-menu" hidden><span>同义词</span><strong></strong></div></div><p class="example-caption">我们以为这样显得更聪明。</p></div></div>
 <p class="sr-only" data-readable data-before="我们应该运用简单的语汇体系来阐释我们的概念化构想。" data-after="我们应该使用简单的词语来说明我们的想法。">之前: 我们应该运用简单的语汇体系来阐释我们的概念化构想。 改进后: 我们应该使用简单的词语来说明我们的想法。</p>
 </article>
-<article class="example-slide email-slide" data-blossom-slide data-kind="email" aria-labelledby="email-title">
-<h3 id="email-title">请求藏在某个角落。</h3>
+<article class="example-slide email-slide" data-blossom-slide data-kind="email" aria-label="邮件">
 <div class="scene-frame"><div class="mock-app"><div class="mock-toolbar" aria-hidden="true">邮件</div><p class="example-brief">请 Sam 在周五前批准修改后的预算。</p><div class="message-area" aria-hidden="true"><p class="typed-message" data-bad="Sam，你好：
 
 希望你一切顺利。我想借此机会探讨我们共同项目不断变化的财务格局。在携手推进这一重要进程的同时，确保集体优先事项与资源的战略配置保持一致至关重要。在此背景下，期待听到你对附件材料的深入见解，以便进一步拓展合作空间，实现协同发展。" data-good="Sam，请在周五前批准修改后的预算。附件对比表列出了变化和费用。">Sam，你好：
@@ -33,13 +30,11 @@
 
 希望你一切顺利。我想借此机会探讨我们共同项目不断变化的财务格局。在携手推进这一重要进程的同时，确保集体优先事项与资源的战略配置保持一致至关重要。在此背景下，期待听到你对附件材料的深入见解，以便进一步拓展合作空间，实现协同发展。 你需要我做什么？ 改进后: Sam，请在周五前批准修改后的预算。附件对比表列出了变化和费用。</p>
 </article>
-<article class="example-slide chat-slide" data-blossom-slide data-kind="chat" aria-labelledby="chat-title">
-<h3 id="chat-title">写满一屏，还是没回答。</h3>
+<article class="example-slide chat-slide" data-blossom-slide data-kind="chat" aria-label="工作群聊">
 <div class="scene-frame"><div class="mock-app"><div class="mock-toolbar" aria-hidden="true">工作群聊</div><p class="example-brief">会议能改到 14:00 吗？</p><div class="message-area" aria-hidden="true"><p class="typed-message" data-bad="感谢提出这个深思熟虑的建议。日程安排是一个多维度的问题，需要全面考虑团队成员的时间。个人偏好和共同目标都值得深入探讨。关键在于找到一种能够促进高效协作、为有意义的交流创造空间，并充分发挥团队潜力的方法。" data-good="可以，14:00 我有空。">感谢提出这个深思熟虑的建议。日程安排是一个多维度的问题，需要全面考虑团队成员的时间。个人偏好和共同目标都值得深入探讨。关键在于找到一种能够促进高效协作、为有意义的交流创造空间，并充分发挥团队潜力的方法。</p></div><p class="recipient-reply" aria-hidden="true">所以，行还是不行？</p></div></div>
 <p class="sr-only" data-readable data-before="感谢提出这个深思熟虑的建议。日程安排是一个多维度的问题，需要全面考虑团队成员的时间。个人偏好和共同目标都值得深入探讨。关键在于找到一种能够促进高效协作、为有意义的交流创造空间，并充分发挥团队潜力的方法。 所以，行还是不行？" data-after="可以，14:00 我有空。">之前: 感谢提出这个深思熟虑的建议。日程安排是一个多维度的问题，需要全面考虑团队成员的时间。个人偏好和共同目标都值得深入探讨。关键在于找到一种能够促进高效协作、为有意义的交流创造空间，并充分发挥团队潜力的方法。 所以，行还是不行？ 改进后: 可以，14:00 我有空。</p>
 </article>
-<article class="example-slide image-slide" data-blossom-slide data-kind="image" aria-labelledby="image-title">
-<h3 id="image-title">特效很多，有用信息没有。</h3>
+<article class="example-slide image-slide" data-blossom-slide data-kind="image" aria-label="图片">
 <div class="scene-frame"><div class="mock-app"><div class="mock-toolbar" aria-hidden="true">图片</div><p class="example-brief">发布工作坊通知：周五，14:00，3 号室。</p><div class="poster-area" aria-hidden="true"><div class="excess-poster"><img src="/images/workshop-excess.jpg" alt="" loading="lazy" width="1024" height="1024"><strong>开启未来</strong></div><div class="useful-poster" hidden><strong>工作坊</strong><span>周五 · 14:00</span><span>3 号室</span></div></div><p class="recipient-reply" aria-hidden="true">什么时间？在哪里？</p></div></div>
 <p class="sr-only" data-readable data-before="开启未来 什么时间？在哪里？" data-after="工作坊 周五 14:00 3 号室">之前: 开启未来 什么时间？在哪里？ 改进后: 工作坊 周五 14:00 3 号室</p>
 </article>

@@ -1,25 +1,20 @@
-<section id="examples" class="example-section" aria-labelledby="examples-heading" data-pause="$pause" data-resume="$resume" data-replay="$replay" data-fix="$fix" data-original="$original" data-before-label="$beforeLabel" data-better-label="$betterLabel">
-<h2 id="examples-heading">$heading</h2>
-<div class="example-picker" aria-label="$heading">$example_buttons</div>
+<section id="examples" class="example-section" aria-label="$heading" data-pause="$pause" data-resume="$resume" data-replay="$replay" data-fix="$fix" data-original="$original" data-before-label="$beforeLabel" data-better-label="$betterLabel">
+<div class="example-picker" role="group" aria-label="$heading">$example_buttons</div>
 <div class="example-stage" data-ui>
 <blossom-carousel id="example-carousel" class="example-carousel" tabindex="0" aria-label="$heading">
-<article class="example-slide essay-slide" data-blossom-slide data-kind="essay" aria-labelledby="essay-title">
-<h3 id="essay-title">$essayTitle</h3>
+<article class="example-slide essay-slide" data-blossom-slide data-kind="essay" aria-label="$essayTab">
 <div class="scene-frame"><div class="mock-app"><div class="mock-toolbar" aria-hidden="true"><span>$essayTab</span><span class="formatting">B &nbsp; <i>I</i> &nbsp; <u>U</u></span></div><div class="essay-page" aria-hidden="true"><p class="essay-sentence">$essay_markup</p><div class="synonym-menu" hidden><span>$synonyms</span><strong></strong></div></div><p class="example-caption">$essayNote</p></div></div>
 <p class="sr-only" data-readable data-before="$essay_plain_bad" data-after="$essay_plain_good">$beforeLabel: $essay_plain_bad $betterLabel: $essay_plain_good</p>
 </article>
-<article class="example-slide email-slide" data-blossom-slide data-kind="email" aria-labelledby="email-title">
-<h3 id="email-title">$emailTitle</h3>
+<article class="example-slide email-slide" data-blossom-slide data-kind="email" aria-label="$emailTab">
 <div class="scene-frame"><div class="mock-app"><div class="mock-toolbar" aria-hidden="true">$emailTab</div><p class="example-brief">$emailBrief</p><div class="message-area" aria-hidden="true"><p class="typed-message" data-bad="$emailBad" data-good="$emailGood">$emailBad</p></div><p class="recipient-reply" aria-hidden="true">$emailReply</p></div></div>
 <p class="sr-only" data-readable data-before="$emailBad $emailReply" data-after="$emailGood">$beforeLabel: $emailBad $emailReply $betterLabel: $emailGood</p>
 </article>
-<article class="example-slide chat-slide" data-blossom-slide data-kind="chat" aria-labelledby="chat-title">
-<h3 id="chat-title">$chatTitle</h3>
+<article class="example-slide chat-slide" data-blossom-slide data-kind="chat" aria-label="$chatTab">
 <div class="scene-frame"><div class="mock-app"><div class="mock-toolbar" aria-hidden="true">$chatTab</div><p class="example-brief">$chatBrief</p><div class="message-area" aria-hidden="true"><p class="typed-message" data-bad="$chatBad" data-good="$chatGood">$chatBad</p></div><p class="recipient-reply" aria-hidden="true">$chatReply</p></div></div>
 <p class="sr-only" data-readable data-before="$chatBad $chatReply" data-after="$chatGood">$beforeLabel: $chatBad $chatReply $betterLabel: $chatGood</p>
 </article>
-<article class="example-slide image-slide" data-blossom-slide data-kind="image" aria-labelledby="image-title">
-<h3 id="image-title">$imageTitle</h3>
+<article class="example-slide image-slide" data-blossom-slide data-kind="image" aria-label="$imageTab">
 <div class="scene-frame"><div class="mock-app"><div class="mock-toolbar" aria-hidden="true">$imageTab</div><p class="example-brief">$imageBrief</p><div class="poster-area" aria-hidden="true"><div class="excess-poster"><img src="/images/workshop-excess.jpg" alt="" loading="lazy" width="1024" height="1024"><strong>$imageBadTitle</strong></div><div class="useful-poster" hidden><strong>$imageGoodTitle</strong><span>$imageDay · 14:00</span><span>$imagePlace</span></div></div><p class="recipient-reply" aria-hidden="true">$imageReply</p></div></div>
 <p class="sr-only" data-readable data-before="$imageBadTitle $imageReply" data-after="$imageGoodTitle $imageDay 14:00 $imagePlace">$beforeLabel: $imageBadTitle $imageReply $betterLabel: $imageGoodTitle $imageDay 14:00 $imagePlace</p>
 </article>
