@@ -18,3 +18,5 @@ The workplace evidence explains why this matters. In BetterUp and Stanford Socia
 | Make it easy to put things right | In the [weekend shift case](../skills/slopiquette/references/worked-examples.md#repairing-an-answer-someone-already-used), the recipient explains which decision is at stake. The sender corrects the count and withdraws the recommendation. |
 
 The [earlier 50-site review](source-review.md) documents further precedents for the skill’s checks. Brevity, disclosure and sharing a prompt depend on the task and the receiving community. None is a universal condition of courteous AI use.
+
+The technical-writing guidance adapts two practices from ASD Simplified Technical English: use a consistent name for each thing, and separate procedural steps when their order matters. Slopiquette applies these practices to workplace writing. Formal ASD-STE100 conformance requires the full specification and its dictionary. [ASD maintenance group](https://asd-ste100.org/about.html) · [ASD-STE100, issue 9, section 5](https://www.asd-ste100.org/assets/files/ASD-STE100_ISSUE9.pdf#page=87).

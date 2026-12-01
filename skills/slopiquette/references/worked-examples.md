@@ -91,3 +91,23 @@ This transfers the method without including last week’s private tickets. If th
 **Sender.** “I counted rows twice. There are 18 open requests, below our threshold of 25. I withdraw my recommendation for the weekend shift.” If the shift was already booked, ask whoever controls the rota whether it can still be changed.
 
 > Correct my earlier message using the revised facts. State what changed and whether the original recommendation still holds. Give me a draft to send to the people relying on it.
+
+## Plain technical English
+
+**A procedure.** The screen has an **Export CSV** button. It becomes available when the status is **Ready**.
+
+Draft: “Following the successful completion of processing, initiate the extraction of the requisite file.”
+
+Send: “When the status is **Ready**, select **Export CSV**.”
+
+**An error.** Uploads must be smaller than 10 MB. The selected file is 12 MB. No information about compression or supported formats was supplied.
+
+Draft: “File ingestion was unsuccessful due to size constraints.”
+
+Send: “This file is 12 MB. Choose a file smaller than 10 MB.” Keep “smaller than”. Changing it to “10 MB or less” would give the wrong instruction at the limit.
+
+**A status update.** The payment processor accepted the refund request. The customer has not yet received the money.
+
+Draft: “Your refund has been successfully finalised.”
+
+Send: “The payment processor accepted your refund request. We’re waiting for confirmation that the money reached your account.”

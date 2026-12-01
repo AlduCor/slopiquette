@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "slopiquette",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Prepare replies, decisions, handovers and reusable prompts that colleagues can act on.",
   "author": {
     "name": "Aldu Cornelissen"

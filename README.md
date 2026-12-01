@@ -16,7 +16,7 @@ Try “Check whether the numbers support my recommendation” or “Give my coll
 
 ## Downloads and releases
 
-[Download the skill ZIP](https://github.com/AlduCor/slopiquette/releases/download/v0.4.0/slopiquette-skill.zip) or [download the plugin ZIP](https://github.com/AlduCor/slopiquette/releases/download/v0.4.0/slopiquette-plugin.zip). Both contain the same skill and examples. Private releases require repository access.
+[Download the skill ZIP](https://github.com/AlduCor/slopiquette/releases/download/v0.5.0/slopiquette-skill.zip) or [download the plugin ZIP](https://github.com/AlduCor/slopiquette/releases/download/v0.5.0/slopiquette-plugin.zip). Both contain the same skill and examples. Private releases require repository access.
 
 Build both archives with `python3 scripts/package.py`. The script checks the packaged files against their sources and writes to `dist/`. For a release, use the version from `plugin.json`, tag the checked commit and attach both ZIPs to its GitHub release. The [website](https://github.com/AlduCor/slopiquette-site) pins that release independently.
 

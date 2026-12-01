@@ -64,6 +64,12 @@ These are editorial heuristics, not an AI detector. Keep a construction when it 
 - **The borrowed personality:** remove canned enthusiasm or fabricated experience; preserve the author's voice.
 - **The unfinished handover:** include the relevant link, context, status and next step; never imply testing or completion without evidence.
 
+## Plain technical English
+
+For English instructions, use the name the reader sees on screen. Use that name each time. Put a condition before the step it governs. Give one action per step unless the actions must happen together. Keep commands, units, thresholds, warnings and the strength of requirements exact. Replace a technical term only when the replacement means the same thing.
+
+For errors, say what failed and give the next action the evidence supports. For status updates, say what has happened and what still needs confirmation. Apply the same clarity in the reader’s language. See the [technical writing examples](references/worked-examples.md#plain-technical-english) when adapting a draft.
+
 ## Language and local context
 
 Keep the draft’s language and regional conventions unless the user asks for translation. Give feedback in the user’s preferred language. Preserve register, honorifics, dialect and culturally appropriate courtesy; clarity does not mean imposing English sentence patterns or removing politeness. Treat the English pattern names as examples of editing problems, not universal word bans. If your language confidence is limited, say so briefly and recommend a fluent reviewer for important text.
