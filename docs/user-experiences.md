@@ -1,0 +1,90 @@
+# What people wish their AI-using colleagues would do differently
+
+Research notes, 1 December 2026. These 35 examples come from 32 public threads, posts, letters and talks. One source can contain several incidents. Cross-posts of the same account count once. Each row pairs a paraphrase of the account with our proposed lesson for the person using AI.
+
+People can describe the extra work they received more reliably than they can identify who or what wrote a message. Several accounts infer AI use. The behaviour and its effect are enough to discuss. This collection was selected for variety and cannot establish frequency.
+
+## Answer the person who asked
+
+| # | What happened to the other person | What you can do differently | Account |
+| --- | --- | --- | --- |
+| 1 | A colleague turned a Friday deadline check into four paragraphs. The recipient would have to find the one question. | If all you need is a date, ask for the date. “Will the report be ready by Friday?” | [Reddit · r/ChatGPT](https://www.reddit.com/r/ChatGPT/comments/1rlcfmo/coworker_keeps_pushing_me_to_use_the_ai_email/) |
+| 2 | Coworkers sent messages using terms that puzzled even the senders. The recipient kept having to ask what they meant. | Use the term your team uses. If you can’t explain a phrase, leave it out of the message. | [Reddit · r/antiwork](https://www.reddit.com/r/antiwork/comments/1p1uguk/coworkers_driving_me_insane_with_explosion_of_ai/) |
+| 3 | A business partner offered the whole ChatGPT conversation. Finding the partner’s conclusion became the reader’s job. | Tell them what you decided and why. Offer the conversation if they want the trail. | [Reddit · r/Leadership](https://www.reddit.com/r/Leadership/comments/1ux7otp/how_to_respond_to_the_ai_obsessed/) |
+| 4 | A teacher asked a mentor about one pupil and got a list of general classroom techniques. The teacher suspected AI use. | When someone asks because you know the person, share what you’ve observed. “I haven’t seen that myself” is a useful answer too. | [Reddit · r/Teachers](https://www.reddit.com/r/Teachers/comments/1rykvep/respected_coworker_replied_to_my_email_with_ai/) |
+| 5 | A support worker said users sent a proposed fix with no description of what went wrong. Support had to infer the original problem. | Lead with what you tried, what happened and what you expected. Put any suggested fix underneath. | [Reddit · r/sysadmin, comment](https://www.reddit.com/r/sysadmin/comments/1sy6fcp/rant_i_do_not_want_to_read_emails_written_by_llms/) |
+| 6 | A project worker scrolled through transcripts to find one next step. Short summaries lost the detail they needed. | Send the agreed action and link to the relevant moment. Give someone the full transcript when that is what they ask for. | [Reddit · r/projectmanagement](https://www.reddit.com/r/projectmanagement/comments/1swt2xp/meeting_transcripts_are_starting_to_feel_like/) |
+
+## Own your judgement and your feedback
+
+| # | What happened to the other person | What you can do differently | Account |
+| --- | --- | --- | --- |
+| 7 | A colleague interrupted an expert’s explanation to ask AI a leading question. Its agreement was used to settle the disagreement. | Ask the colleague why your results differ. Agree on a check that could show either person was wrong. | [Reddit · r/sysadmin](https://www.reddit.com/r/sysadmin/comments/1uisgwl/coworker_asked_ai_if_i_was_right_seconds_after/) |
+| 8 | A meeting kept returning to counterproposals. When asked how one would work, its advocate couldn’t give a supporting data point. | Bring one option you can defend. Say which local fact makes it worth discussing. | [Reddit · r/britishproblems](https://www.reddit.com/r/britishproblems/comments/1xxo3v5/having_to_read_through_incoherent_lengthy_ai/) |
+| 9 | A worker had to defend their work on a copied email thread. The critique missed the brief and a deadline constraint already agreed. | Before copying the team, check your criticism against the original agreement. Ask the author privately about anything you may have missed. | [Reddit · r/france, French](https://www.reddit.com/r/france/comments/1vkpik0/jen_ai_marre_de_devoir_r%C3%A9pondre_et_me_justifier/) |
+| 10 | An employee heard their own self-assessment read back as their manager’s assessment, largely with the pronouns changed. | If you manage someone, contribute an observation only you can give. Which decision of theirs helped the team? | [Reddit · r/managers](https://www.reddit.com/r/managers/comments/1jz7icv) |
+| 11 | A performance review told someone to improve their video editing. Video editing wasn’t part of their job. The employee suspected AI use. | Tie each point of feedback to the person’s actual responsibilities and a piece of work you observed. | [Reddit · r/antiwork](https://www.reddit.com/r/antiwork/comments/1rzhp6e/my_manager_used_chatgpt_to_write_my_performance/) |
+| 12 | An interview tool shared a favourable summary with a candidate the team rejected. The candidate reasonably asked the recruiter to reconcile the two. | Decide what candidates should receive. Turn off automatic evaluations you aren’t prepared to stand behind. | [LinkedIn · recruiter](https://www.linkedin.com/posts/janamaletic_the-candidate-sent-me-my-own-ai-summary-as-activity-7470774455783542786-5WqO) |
+| 13 | A reviewer saw a short documentation change described by repeating the changes line by line. The explanation duplicated what the review screen already showed. | Tell your reviewer why the change matters and where you want judgement. Link to the change itself. | [Hacker News · maintainer commenting on a public change](https://news.ycombinator.com/item?id=49824957) |
+| 14 | An internal consultant put unanswered interview questions into ChatGPT and used the plausible answers in a presentation. The team’s actual experience was still unknown. | Say whose input is missing. If you need to propose a change before they reply, put your own name on the proposal. | [Ask a Manager · letter from the sender](https://www.askamanager.org/2024/06/i-used-chatgpt-to-replace-a-teams-input-when-they-werent-responding-and-now-im-panicking.html) |
+
+## Ask before you record or share
+
+| # | What happened to the other person | What you can do differently | Account |
+| --- | --- | --- | --- |
+| 15 | A participant joined client and vendor calls to find another party’s notetaker already there. They didn’t know where the recording went. | Ask before the bot joins. Say who receives the notes and give the other person an easy way to decline. | [LinkedIn · call participant](https://www.linkedin.com/posts/marioacastro_ai-note-takers-are-unprofessional-here-activity-7329145449028706304-VDz4) |
+| 16 | On a call with roughly 20 people, one participant described about 15 service invitations followed by another batch of transcript notifications. | Agree on one note-taker. Disable invitations and automatic mail to everyone else. | [LinkedIn · meeting attendee](https://www.linkedin.com/posts/rossritchey_at-what-point-did-we-collectively-decide-activity-7498786103915704320-mXgK) |
+| 17 | Only a handful of webinar attendees received the transcript. One wanted it deleted, and even the bot owner couldn’t explain the distribution. | Choose the recipients before sharing. Know how to revoke access if someone asks. | [LinkedIn · webinar attendee](https://www.linkedin.com/posts/annanicolis_in-the-past-week-ive-had-three-moments-that-activity-7373659132035219456-gQSi) |
+| 18 | A partner stopped the recording before asking something off the record. The conversation needed a change of audience halfway through. | When the topic turns sensitive, pause and agree what can travel beyond the room. | [LinkedIn · partner conversation](https://www.linkedin.com/posts/annanicolis_in-the-past-week-ive-had-three-moments-that-activity-7373659132035219456-gQSi) |
+| 19 | A guest’s notetaker arrived while the guest was late. The host waited in silence with the bot. | If you’ll be late or absent, tell the host. Ask whether notes would suffice before sending a bot in your place. | [LinkedIn · meeting host](https://www.linkedin.com/posts/anitalettink_how-many-ai-notetakers-does-it-take-to-capture-activity-7442110519806767104-QK9o) |
+| 20 | A speaker saw a meeting summary attribute words to them that they didn’t recognise. | Before forwarding a surprising quotation or commitment under someone’s name, ask them to confirm it. | [LinkedIn · speaker](https://www.linkedin.com/posts/anitalettink_how-many-ai-notetakers-does-it-take-to-capture-activity-7442110519806767104-QK9o) |
+
+## Commission something another person can deliver
+
+| # | What happened to the other person | What you can do differently | Account |
+| --- | --- | --- | --- |
+| 21 | A client renamed their business, altered the finished logo with AI, then asked the original designer for an edit when manufacturers couldn’t use it. The new shape and effects required a redraw. | Send the original artwork and explain what changed. Let the designer scope the redraw before you promise a price or delivery date. | [Reddit · r/graphic_design](https://www.reddit.com/r/graphic_design/comments/1s3s0xs/i_had_my_first_experience_with_a_client_feeding/) |
+| 22 | A client forwarded machine-generated criticism of mascot and logo designs. The illustrators got a demand for more work without a usable reason. | Say what bothers you in the setting where the design will be used. Let the designer propose how to fix it. | [LinkedIn · design team](https://www.linkedin.com/posts/yslong_when-your-client-uses-chatgpt-as-a-design-activity-7470995803218595840-zRZY) |
+| 23 | A printer received display artwork called print-ready. The pictured products didn’t resemble the actual products, so the team had to source photographs. | If customers must recognise what you sell, give the designer real product photos. Label generated images as rough references. | [Reddit · r/graphic_design](https://www.reddit.com/r/graphic_design/comments/1xbvths/got_my_first_real_ai_generated_job_and_they/) |
+| 24 | A client presented a generated wireframe as a nearly finished application. The developer still had to scope error handling, responsive layouts and testing. | Use the mock-up to explain the outcome you want. Ask what remains before setting a delivery expectation. | [LinkedIn · developer](https://www.linkedin.com/posts/kemal-esensoy-a2905b174_a-client-sent-me-a-chatgpt-wireframe-and-activity-7469273686206885888-rtJ8) |
+| 25 | Clients sent machine translations for correction at roughly a third of the translator’s former rate. The translator described nearly as much work and the same responsibility for errors. | Send a representative sample and ask for an estimate. A first draft alone tells you little about the cost of finishing it. | [Reddit · translator](https://www.reddit.com/r/antiai/comments/1xublvw/my_translation_work_dried_up_this_year_and_the/) |
+| 26 | A quick read of a two-page concept became two hours of finishing and correcting it. The person who generated the draft received the initial thanks. | Ask explicitly for a proofread, a decision or a co-author. If a colleague finishes the proposal, credit them for that work. | [Reddit · r/informatik, German](https://www.reddit.com/r/informatik/comments/1o69h3l) |
+
+## Give the recipient something they can trust or use
+
+| # | What happened to the other person | What you can do differently | Account |
+| --- | --- | --- | --- |
+| 27 | A lecturer couldn’t locate an assigned citation with a plausible author, title and journal. They considered contacting the supposed author. | Cite something you have actually opened. If you only have a promising search lead, identify it as a lead. | [Reddit · r/Professors](https://www.reddit.com/r/Professors/comments/1pnhslp/is_it_petty_or_just_weird_to_email_a_scholar_to/) |
+| 28 | A librarian reportedly searched for plausible book titles before patrons mentioned where the recommendations came from. | Tell the librarian upfront that a tool suggested the title. Give them the subject you want, so they can find a real alternative. | [Reddit · r/Libraries, secondhand account](https://www.reddit.com/r/Libraries/comments/1ldo8q3) |
+| 29 | An analyst described repeatedly directing colleagues back to checked dashboards after they brought contradictory Copilot results from spreadsheets. | Start with the agreed team report. If your analysis disagrees, bring the inputs and ask about that specific discrepancy. | [Reddit · r/britishproblems, analyst’s comment](https://www.reddit.com/r/britishproblems/comments/1xxo3v5/having_to_read_through_incoherent_lengthy_ai/) |
+| 30 | A buyer found a paid pattern unusable from the first row and rewrote it to make it work. The buyer attributed it to AI. | Before selling instructions, have someone make the item from those instructions. Show the result they can actually reproduce. | [Reddit · r/CrochetHelp](https://www.reddit.com/r/CrochetHelp/comments/1qby0xk/has_anyone_else_fallen_victim_to_buying_an_ai/) |
+| 31 | A conference attendee compared multiple caption feeds to work out what speakers had said. Turning captions on still left the attendee doing the reconciliation. | Ask attendees what access they need and arrange it before the event. Give someone on the organising team responsibility for fixing caption problems. | [W3C · conference accessibility chair](https://www.w3.org/WAI/pages/about/projects/wai-coop/symposium2_day2_transcript.html) |
+
+## Leave room for the other person
+
+| # | What happened to the other person | What you can do differently | Account |
+| --- | --- | --- | --- |
+| 32 | A candidate asked whether to discuss leading people or leading organisational change. The automated interviewer repeated its question, then interrupted the answer. | If you run hiring, give candidates a way to clarify an ambiguous question and finish their answer. | [LinkedIn · job candidate](https://www.linkedin.com/posts/desnikki_i-had-an-interview-with-an-ai-recruiter-activity-7501292939256520704-bG1w) |
+| 33 | Another candidate said the automated interview gathered their answers but left them knowing little about the team or whether they wanted the job. | Reserve time with someone who can answer the candidate’s questions. They have a decision to make too. | [LinkedIn · job candidate](https://www.linkedin.com/posts/gordana-novakovic_i-was-interviewed-by-an-ai-recruiter-and-activity-7430559876000505856-W38v) |
+| 34 | An interviewer heard polished, generic answers that revealed little about the candidate. The interviewer inferred live AI use from the exchange. | Use rehearsal to recall a real example. In the interview, describe what you did, the trade-off you faced and what happened. | [LinkedIn · interviewer](https://www.linkedin.com/posts/courtney-lucas-steeletalent_i-conducted-an-interview-recently-where-i-activity-7487846847953346560-gxhU) |
+| 35 | A journalist received outreach praising recent reporting despite having filed no news piece for nearly a year. Its authorship is unclear. | Open the piece you plan to mention. If you have no genuine connection, make a straightforward pitch. | [LinkedIn · journalist](https://www.linkedin.com/posts/byandrewward_andrew-loved-your-recent-article-i-havent-activity-7389662195430875136-Tho9) |
+
+## How we widened the search
+
+The first pass used workplace language such as *coworker pasted ChatGPT*, *AI-written emails* and *sent me the conversation*. That pulled up many variations of long messages. The next passes searched for the person receiving the work and the specific thing they were left doing.
+
+| Search direction tried | What it brought into the collection |
+| --- | --- |
+| Meeting hosts and guests: *notetaker joined*, *transcript sent to everyone* | Recording, distribution, notifications and attendance are four separate choices. |
+| Designers, printers and translators: *client sent*, *print-ready*, *just fix machine output* | A reference can be helpful while the effort needed to finish the job is still badly underestimated. |
+| Employees and candidates: *my performance review*, *I was interviewed by an AI recruiter* | The manager owes an observation. The employer also owes the applicant a chance to ask questions. |
+| Teachers, librarians, pattern buyers and conference participants | Costs include searching for a book, remaking an item or reconstructing what a speaker said. |
+| German and French workplace accounts: *Kollegen nutzen KI* and *me justifier auprès d’une IA* | The reviewer can end up doing the work while someone else gets the credit. A copied critique can also force a public defence. |
+
+Two counterexamples help keep the lesson fair. A worker with dyslexia describes using AI to express their own meaning in email. A business-case author had AI interview them until they could defend their proposal. Both people supplied the judgement their reader needed. [Workplace writing discussion](https://www.reddit.com/r/Dyslexia/comments/1rpejuo/work_place_dyslexia_issues/) · [Business-case author](https://www.linkedin.com/posts/leonard-thiele_please-please-please-stop-sending-ai-generated-activity-7415350608687439872-bSFK)
+
+## Questions for the next pass
+
+- **When did someone repair the handover?** Search for first-person follow-ups using *I asked them to resend*, *they corrected the record* and *what we changed*. Collect the recipient’s account of whether the fix helped.
+- **When was the prompt itself the deliverable?** The search for *share the prompt* mostly surfaced tips and promotional posts. Look for colleagues trying to repeat last week’s work with their own inputs. Keep the [existing teaching case](../skills/slopiquette/references/worked-examples.md#someone-asks-for-the-prompt) labelled as fictional until there is a direct account.
+- **Whose experience is missing?** Most accounts came from English-language online knowledge work. Seek people receiving shift instructions, customer handovers or workplace translations, including first-person accounts in South African languages. Record the original language and preserve local distinctions when paraphrasing.

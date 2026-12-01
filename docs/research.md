@@ -4,6 +4,8 @@ Checked 30 November 2026. This project is an independent editorial guide, not an
 
 The [50-site source review](source-review.md) records what each source contributes and how it changes an agent’s handover. The [additional worked cases](../skills/slopiquette/references/review-and-evidence.md) apply that research to original briefs.
 
+[What people wish their AI-using colleagues would do differently](user-experiences.md) collects public accounts and practical choices for the people sending the work.
+
 ## Claims
 
 - **40%**: BetterUp Labs and Stanford Social Media Lab, online survey of 1,150 full-time US desk workers, September 2025. Respondents reported receiving workslop in the previous month. https://www.betterup.com/workslop
