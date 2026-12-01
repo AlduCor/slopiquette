@@ -4,6 +4,16 @@ Help your AI produce work other people can act on. An installable agent skill wi
 
 **Private draft.** The website and public plugin listings have not launched. The skill and plugin live in [AlduCor/slopiquette](https://github.com/AlduCor/slopiquette).
 
+## Slopiquette Policy
+
+We use AI to save time across the whole team. We count the work it takes someone else to understand, check and use what we send.
+
+- We tell our agent who the work is for and what that person needs to decide or do.
+- We stand behind our recommendations. When we challenge someone’s work, we bring the evidence and explain our concern.
+- We leave other people’s decisions to them. We ask before sharing their information or making commitments in their name.
+- We include what the next person needs, whether that’s a source, a file they can edit or a prompt they can run.
+- When we get something wrong, we correct it with everyone who may have acted on it.
+
 ## Slopiquette principles
 
 Slopiquette is the courtesy you owe someone when you use AI to prepare work for them. The [six principles in the skill](skills/slopiquette/SKILL.md#principles) guide every handover. The [research notes](docs/principles.md) explain where they came from and show how each changes an answer.
