@@ -1,6 +1,6 @@
 # Research and editorial notes
 
-Checked 30 November 2026. This project is an independent editorial guide, not an AI detector and not affiliated with the research organisations or existing slop-grenade sites.
+Checked 30 November 2026. This project is an independent editorial guide, not an AI detector and not affiliated with the research organisations or existing slop grenade sites.
 
 The [50-site source review](source-review.md) records what each source contributes and how it changes an agent’s handover. The [additional worked cases](../skills/slopiquette/references/review-and-evidence.md) apply that research to original briefs.
 
