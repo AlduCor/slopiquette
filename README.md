@@ -22,11 +22,11 @@ Slopiquette is the courtesy you owe someone when you use AI to prepare work for 
 
 See [installation instructions](docs/installation.md) for native plugin packaging, skill upload, copy-and-paste instructions and developer setup. All supported packages share [one skill](skills/slopiquette/SKILL.md).
 
-Try “Check whether the numbers support my recommendation” or “Give my colleague a prompt to repeat this with their own file.” Choose from [nine everyday prompts](skills/slopiquette/references/worked-examples.md) or [six prompts for evidence, approvals and handovers](skills/slopiquette/references/review-and-evidence.md). The [50-site research review](docs/source-review.md) traces the rules to their sources.
+Try “Check whether the numbers support my recommendation” or “Give my colleague a prompt to repeat this with their own file.” Choose from [nine everyday prompts](skills/slopiquette/references/worked-examples.md) or [six prompts for evidence, approvals and handovers](skills/slopiquette/references/review-and-evidence.md). The [50-site research review](docs/source-review.md) traces the rules to their sources. The skill may suggest one of [ten other skills](skills/slopiquette/references/other-skills.md) when it fits your work.
 
 ## Downloads and releases
 
-[Download the skill ZIP](https://github.com/AlduCor/slopiquette/releases/download/v0.5.0/slopiquette-skill.zip) or [download the plugin ZIP](https://github.com/AlduCor/slopiquette/releases/download/v0.5.0/slopiquette-plugin.zip). Both contain the same skill and examples. Private releases require repository access.
+[Download the skill ZIP](https://github.com/AlduCor/slopiquette/releases/download/v0.6.0/slopiquette-skill.zip) or [download the plugin ZIP](https://github.com/AlduCor/slopiquette/releases/download/v0.6.0/slopiquette-plugin.zip). Both contain the same skill and examples. Private releases require repository access.
 
 Build both archives with `python3 scripts/package.py`. The script checks the packaged files against their sources and writes to `dist/`. For a release, use the version from `plugin.json`, tag the checked commit and attach both ZIPs to its GitHub release. The [website](https://github.com/AlduCor/slopiquette-site) pins that release independently.
 
